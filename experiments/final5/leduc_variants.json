@@ -1,0 +1,212 @@
+{
+ "reference__ppo_s1042": {
+  "algo": "ppo",
+  "variant": "reference",
+  "seed": 1042,
+  "exploitability": 721.6315238014739
+ },
+ "greedy__ppo_s1042": {
+  "algo": "ppo",
+  "variant": "greedy",
+  "seed": 1042,
+  "exploitability": 866.6666666666667
+ },
+ "reference__ppo_s1043": {
+  "algo": "ppo",
+  "variant": "reference",
+  "seed": 1043,
+  "exploitability": 1024.3425194979045
+ },
+ "greedy__ppo_s1043": {
+  "algo": "ppo",
+  "variant": "greedy",
+  "seed": 1043,
+  "exploitability": 1266.6666666666665
+ },
+ "reference__ppo_s1044": {
+  "algo": "ppo",
+  "variant": "reference",
+  "seed": 1044,
+  "exploitability": 694.1678121944941
+ },
+ "greedy__ppo_s1044": {
+  "algo": "ppo",
+  "variant": "greedy",
+  "seed": 1044,
+  "exploitability": 866.6666666666667
+ },
+ "reference__ppo_s1045": {
+  "algo": "ppo",
+  "variant": "reference",
+  "seed": 1045,
+  "exploitability": 483.15056131620116
+ },
+ "greedy__ppo_s1045": {
+  "algo": "ppo",
+  "variant": "greedy",
+  "seed": 1045,
+  "exploitability": 550.0
+ },
+ "reference__ppo_s1046": {
+  "algo": "ppo",
+  "variant": "reference",
+  "seed": 1046,
+  "exploitability": 533.4494782812677
+ },
+ "greedy__ppo_s1046": {
+  "algo": "ppo",
+  "variant": "greedy",
+  "seed": 1046,
+  "exploitability": 483.3333333333333
+ },
+ "reference__nfsp_s1042": {
+  "algo": "nfsp",
+  "variant": "reference",
+  "seed": 1042,
+  "exploitability": 310.63116355662913
+ },
+ "best_response__nfsp_s1042": {
+  "algo": "nfsp",
+  "variant": "best_response",
+  "seed": 1042,
+  "exploitability": 700.0000000000001
+ },
+ "reference__nfsp_s1043": {
+  "algo": "nfsp",
+  "variant": "reference",
+  "seed": 1043,
+  "exploitability": 301.2750674137341
+ },
+ "best_response__nfsp_s1043": {
+  "algo": "nfsp",
+  "variant": "best_response",
+  "seed": 1043,
+  "exploitability": 866.6666666666667
+ },
+ "reference__nfsp_s1044": {
+  "algo": "nfsp",
+  "variant": "reference",
+  "seed": 1044,
+  "exploitability": 332.2990807343659
+ },
+ "best_response__nfsp_s1044": {
+  "algo": "nfsp",
+  "variant": "best_response",
+  "seed": 1044,
+  "exploitability": 900.0000000000001
+ },
+ "reference__nfsp_s1045": {
+  "algo": "nfsp",
+  "variant": "reference",
+  "seed": 1045,
+  "exploitability": 374.40696252014175
+ },
+ "best_response__nfsp_s1045": {
+  "algo": "nfsp",
+  "variant": "best_response",
+  "seed": 1045,
+  "exploitability": 616.6666666666667
+ },
+ "reference__nfsp_s1046": {
+  "algo": "nfsp",
+  "variant": "reference",
+  "seed": 1046,
+  "exploitability": 262.5293633703197
+ },
+ "best_response__nfsp_s1046": {
+  "algo": "nfsp",
+  "variant": "best_response",
+  "seed": 1046,
+  "exploitability": 700.0000000000001
+ },
+ "reference__deepcfr_s1042": {
+  "algo": "deepcfr",
+  "variant": "reference",
+  "seed": 1042,
+  "exploitability": 185.89132923341234
+ },
+ "current0__deepcfr_s1042": {
+  "algo": "deepcfr",
+  "variant": "current0",
+  "seed": 1042,
+  "exploitability": 1508.3744277738915
+ },
+ "current1__deepcfr_s1042": {
+  "algo": "deepcfr",
+  "variant": "current1",
+  "seed": 1042,
+  "exploitability": 790.4066491912362
+ },
+ "reference__deepcfr_s1043": {
+  "algo": "deepcfr",
+  "variant": "reference",
+  "seed": 1043,
+  "exploitability": 172.10549943725405
+ },
+ "current0__deepcfr_s1043": {
+  "algo": "deepcfr",
+  "variant": "current0",
+  "seed": 1043,
+  "exploitability": 346.71282036277796
+ },
+ "current1__deepcfr_s1043": {
+  "algo": "deepcfr",
+  "variant": "current1",
+  "seed": 1043,
+  "exploitability": 1650.0
+ },
+ "reference__deepcfr_s1044": {
+  "algo": "deepcfr",
+  "variant": "reference",
+  "seed": 1044,
+  "exploitability": 165.95651951762616
+ },
+ "current0__deepcfr_s1044": {
+  "algo": "deepcfr",
+  "variant": "current0",
+  "seed": 1044,
+  "exploitability": 1245.121923566213
+ },
+ "current1__deepcfr_s1044": {
+  "algo": "deepcfr",
+  "variant": "current1",
+  "seed": 1044,
+  "exploitability": 774.4183098721209
+ },
+ "reference__deepcfr_s1045": {
+  "algo": "deepcfr",
+  "variant": "reference",
+  "seed": 1045,
+  "exploitability": 161.4539835296193
+ },
+ "current0__deepcfr_s1045": {
+  "algo": "deepcfr",
+  "variant": "current0",
+  "seed": 1045,
+  "exploitability": 862.6395096383648
+ },
+ "current1__deepcfr_s1045": {
+  "algo": "deepcfr",
+  "variant": "current1",
+  "seed": 1045,
+  "exploitability": 977.0001218590144
+ },
+ "reference__deepcfr_s1046": {
+  "algo": "deepcfr",
+  "variant": "reference",
+  "seed": 1046,
+  "exploitability": 182.19917921001962
+ },
+ "current0__deepcfr_s1046": {
+  "algo": "deepcfr",
+  "variant": "current0",
+  "seed": 1046,
+  "exploitability": 681.748339328235
+ },
+ "current1__deepcfr_s1046": {
+  "algo": "deepcfr",
+  "variant": "current1",
+  "seed": 1046,
+  "exploitability": 977.226337565651
+ }
+}

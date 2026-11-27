@@ -1,0 +1,12 @@
+{
+ "agent": "nfsp_ext_s1044",
+ "algo": "nfsp_ext",
+ "seed": 1044,
+ "opponent": "trapper",
+ "group": "rule",
+ "mean": -778.1,
+ "se": 40.20050116676173,
+ "deals": 5000,
+ "seconds": 13.099843740463257,
+ "eval_seed": 60000000
+}

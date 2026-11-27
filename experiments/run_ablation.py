@@ -47,6 +47,30 @@ Both also measure, and play, the extended PPO and Deep CFR runs (ppo_ext,
 deepcfr_ext): the h2h winner and the least exploitable agent of the final
 evaluation, on the same deals.
 
+A follow-up on the playing-style analysis (the agents' folds follow the hand's
+equity closely before the flop, but hardly on the river):
+
+  ppo_hand_strength  the ppo_v2 winner trained on the 'rich_hs' observation: the
+                  rich observation plus two hand-strength features (hand strength
+                  now against a random hand, and the pre-flop equity of the hole
+                  cards; hand_strength.py). Same configuration, seeds and budget,
+                  no retuning. Two arms:
+                    A  original    the finalist runs (rich observation)
+                    C  retrained   trained on the rich_hs observation
+                  Besides the usual measurements, every arm reports the Spearman
+                  correlation between equity and P(fold | facing a bet) per street
+                  group in its match against tag (as in the thesis).
+  ppo_opponent_pool  the ppo_v2 winner trained against a pool of its 20 newest frozen
+                  snapshots (self_play.py) instead of only the newest one: each
+                  episode plays the newest snapshot with probability 0.5, otherwise a
+                  uniformly drawn older one. With the winner's snapshot interval of
+                  9321 episodes, the pool spans the last ~186k episodes. Same warm-up
+                  against honest, configuration, seeds and budget. Two arms:
+                    A  original    the finalist runs (newest snapshot only)
+                    C  retrained   trained against the snapshot pool
+                  (self_play_ablation.py tested a pool of 10 on the earlier ppo_v1
+                  configuration with 2 seeds and found no clear effect.)
+
 Every arm gets the same measurement (the held-out protocol of heldout_eval.py):
 held-out panel (FINAL_PANEL_SEED deals), LBR, a match against tag for the
 style statistics (incl. P(fold | check free)), and duplicate head-to-head
@@ -108,6 +132,19 @@ ABLATIONS = {
         'arms': [('A', 'tuned (nfsp_v3 winner, extended)'),
                  ('C', 'literature values (eta 0.1, eps 0.08, RL lr 1e-4, reservoir 1.5M, replay 200k)')],
         'refs': EXTENDED_REFS, 'measure_refs': True,
+    },
+    'ppo_hand_strength': {
+        'study': 'ppo_v2', 'kind': 'ppo', 'variant': 'hand_strength', 'fixed': {'obs': 'rich_hs'},
+        'title': 'Hand-strength observation ablation, PPO',
+        'arms': [('A', 'original (rich observation)'),
+                 ('C', 'retrained with the hand-strength features (rich_hs)')],
+    },
+    'ppo_opponent_pool': {
+        'study': 'ppo_v2', 'kind': 'ppo', 'variant': 'opponent_pool20',
+        'fixed': {'opponent_pool': 20, 'pool_latest_frac': 0.5},
+        'title': 'Snapshot-pool ablation, PPO',
+        'arms': [('A', 'original (newest snapshot only)'),
+                 ('C', 'retrained against a pool of the 20 newest snapshots (newest half of the time)')],
     },
 }
 
@@ -264,7 +301,8 @@ def cmd_measure_one(a):
                      'members': {k: v['mean'] for k, v in panel['members'].items()}},
            'lbr': {'mean': lbr['mean'], 'se': lbr['se']},
            'free_fold': {'mean': statistics.fmean(free) if free else None, 'n': len(free)},
-           'style': {k: stats[k][0] for k in ('VPIP', 'PFR', 'fold facing a bet', 'aggression factor (post-flop)')}}
+           'style': {k: stats[k][0] for k in ('VPIP', 'PFR', 'fold facing a bet', 'aggression factor (post-flop)')},
+           'equity_use': bt.equity_fold_correlation(hands)}
     path = os.path.join(a.work, f'{a.name}.json')
     with open(path + '.tmp', 'w', encoding='utf-8') as f:
         json.dump(out, f, indent=1)
@@ -434,6 +472,19 @@ def report(a, h2h):
                            ['arm', 'score', 'training hours'],
                            [['A: ' + a.spec['arms'][0][1], _agg(a_scores), _agg(a_hours, 1).lstrip('+')],
                             ['C: retrained', _agg(c_scores), _agg(hours, 1).lstrip('+')]]))
+    # how closely the folds follow the hand's equity (measurements made before this was added lack it)
+    groups_eq = ('pre-flop', 'flop and turn', 'river')
+    rows = []
+    for arm, label in rows_spec:
+        arm_seeds = ref_seeds(arm, a) if arm in ref_labels else seeds
+        ms = [m[f'{arm}_s{s}'] for s in arm_seeds if 'equity_use' in m.get(f'{arm}_s{s}', {})]
+        if ms:
+            rows.append([label if arm in ref_labels else f'{arm}: {label}']
+                        + [_agg([x['equity_use'][g] for x in ms], 2) for g in groups_eq])
+    if rows:
+        md.append(_write_table(a.out + '_equity', 'Spearman correlation of equity (vs a random hand) and '
+                               'P(fold | facing a bet), match against tag', ['arm'] + list(groups_eq), rows,
+                               'Close to -1: folds weak hands and continues with strong ones.'))
     with open(a.out + '.md', 'w', encoding='utf-8') as f:
         f.write('\n'.join(md))
     with open(a.out + '.json', 'w', encoding='utf-8') as f:

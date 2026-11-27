@@ -1,0 +1,12 @@
+{
+ "agent": "nfsp_s1042",
+ "algo": "nfsp",
+ "seed": 1042,
+ "opponent": "chart",
+ "group": "rule",
+ "mean": -466.9,
+ "se": 49.170717199223134,
+ "deals": 5000,
+ "seconds": 15.556144952774048,
+ "eval_seed": 60000000
+}

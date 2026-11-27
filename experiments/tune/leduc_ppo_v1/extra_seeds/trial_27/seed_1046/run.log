@@ -1,0 +1,165 @@
+
+----------------------------------------
+  episode      |  49999
+  reward       |  -1215.0134027311537
+----------------------------------------
+[Episode 49999] panel min -1215.0  mean -585.7 mbb/h  |  best_response -1215±0  equilibrium -586±0  random +424±0
+[Episode 49999]   actions: call=29% raise=40% fold=16% check=15%  (23s)
+  updates: 8 | policy: -0.00777 | value: 8.38404 | entropy: 0.9869 | approx_kl: 0.00275
+
+----------------------------------------
+  episode      |  99999
+  reward       |  -958.2781865773092
+----------------------------------------
+[Episode 99999] panel min -958.3  mean -435.6 mbb/h  |  best_response -958±0  equilibrium -436±0  random +896±0
+[Episode 99999]   actions: call=35% raise=43% fold=3% check=19%  (0s)
+  updates: 22 | policy: -0.00203 | value: 11.69765 | entropy: 0.6991 | approx_kl: 0.00067
+
+----------------------------------------
+  episode      |  149999
+  reward       |  -816.11074725594
+----------------------------------------
+[Episode 149999] panel min -816.1  mean -396.6 mbb/h  |  best_response -816±0  equilibrium -397±0  random +957±0
+[Episode 149999]   actions: call=41% raise=44% fold=1% check=14%  (0s)
+  updates: 37 | policy: -0.00098 | value: 11.21385 | entropy: 0.5542 | approx_kl: 0.00051
+
+----------------------------------------
+  episode      |  199999
+  reward       |  -733.9121213746591
+----------------------------------------
+[Episode 199999] panel min -733.9  mean -357.2 mbb/h  |  best_response -734±0  equilibrium -357±0  random +913±0
+[Episode 199999]   actions: call=48% raise=37% fold=1% check=14%  (0s)
+  updates: 52 | policy: -0.00075 | value: 9.48732 | entropy: 0.4746 | approx_kl: 0.00100
+
+----------------------------------------
+  episode      |  249999
+  reward       |  -733.9016359777758
+----------------------------------------
+[Episode 249999] panel min -733.9  mean -336.6 mbb/h  |  best_response -734±0  equilibrium -337±0  random +908±0
+[Episode 249999]   actions: call=50% raise=35% fold=0% check=14%  (0s)
+  updates: 67 | policy: -0.00040 | value: 9.23063 | entropy: 0.4182 | approx_kl: 0.00030
+
+----------------------------------------
+  episode      |  299999
+  reward       |  -741.0476331372853
+----------------------------------------
+[Episode 299999] panel min -741.0  mean -322.9 mbb/h  |  best_response -741±0  equilibrium -323±0  random +903±0
+[Episode 299999]   actions: call=52% raise=34% fold=0% check=14%  (0s)
+  updates: 82 | policy: 0.00014 | value: 8.78389 | entropy: 0.3637 | approx_kl: 0.00057
+
+----------------------------------------
+  episode      |  349999
+  reward       |  -739.5128403911131
+----------------------------------------
+[Episode 349999] panel min -739.5  mean -312.1 mbb/h  |  best_response -740±0  equilibrium -312±0  random +893±0
+[Episode 349999]   actions: call=54% raise=32% fold=0% check=14%  (0s)
+  updates: 96 | policy: -0.00015 | value: 8.52988 | entropy: 0.3456 | approx_kl: 0.00053
+
+----------------------------------------
+  episode      |  399999
+  reward       |  -748.9989477766851
+----------------------------------------
+[Episode 399999] panel min -749.0  mean -308.3 mbb/h  |  best_response -749±0  equilibrium -308±0  random +894±0
+[Episode 399999]   actions: call=55% raise=31% fold=0% check=14%  (0s)
+  updates: 111 | policy: 0.00013 | value: 8.48009 | entropy: 0.3079 | approx_kl: 0.00079
+
+----------------------------------------
+  episode      |  449999
+  reward       |  -750.2405380503836
+----------------------------------------
+[Episode 449999] panel min -750.2  mean -305.1 mbb/h  |  best_response -750±0  equilibrium -305±0  random +899±0
+[Episode 449999]   actions: call=55% raise=31% fold=0% check=14%  (0s)
+  updates: 125 | policy: 0.00009 | value: 8.39209 | entropy: 0.2783 | approx_kl: 0.00067
+
+----------------------------------------
+  episode      |  499999
+  reward       |  -758.0001189820711
+----------------------------------------
+[Episode 499999] panel min -758.0  mean -295.9 mbb/h  |  best_response -758±0  equilibrium -296±0  random +880±0
+[Episode 499999]   actions: call=58% raise=28% fold=0% check=14%  (0s)
+  updates: 140 | policy: 0.00025 | value: 8.60301 | entropy: 0.2570 | approx_kl: 0.00114
+
+----------------------------------------
+  episode      |  549999
+  reward       |  -760.1966863552805
+----------------------------------------
+[Episode 549999] panel min -760.2  mean -302.0 mbb/h  |  best_response -760±0  equilibrium -302±0  random +901±0
+[Episode 549999]   actions: call=55% raise=31% fold=0% check=14%  (0s)
+  updates: 154 | policy: 0.00012 | value: 8.44288 | entropy: 0.2526 | approx_kl: 0.00022
+
+----------------------------------------
+  episode      |  599999
+  reward       |  -763.2666838334962
+----------------------------------------
+[Episode 599999] panel min -763.3  mean -297.8 mbb/h  |  best_response -763±0  equilibrium -298±0  random +909±0
+[Episode 599999]   actions: call=55% raise=31% fold=0% check=14%  (0s)
+  updates: 169 | policy: -0.00029 | value: 8.58111 | entropy: 0.2287 | approx_kl: 0.00062
+
+----------------------------------------
+  episode      |  649999
+  reward       |  -761.664311950679
+----------------------------------------
+[Episode 649999] panel min -761.7  mean -295.0 mbb/h  |  best_response -762±0  equilibrium -295±0  random +908±0
+[Episode 649999]   actions: call=55% raise=31% fold=0% check=14%  (0s)
+  updates: 183 | policy: -0.00003 | value: 8.72233 | entropy: 0.2272 | approx_kl: 0.00031
+
+----------------------------------------
+  episode      |  699999
+  reward       |  -760.1776804049128
+----------------------------------------
+[Episode 699999] panel min -760.2  mean -296.8 mbb/h  |  best_response -760±0  equilibrium -297±0  random +915±0
+[Episode 699999]   actions: call=54% raise=32% fold=0% check=14%  (0s)
+  updates: 198 | policy: -0.00016 | value: 8.63966 | entropy: 0.2090 | approx_kl: 0.00048
+
+----------------------------------------
+  episode      |  749999
+  reward       |  -772.9561892909018
+----------------------------------------
+[Episode 749999] panel min -773.0  mean -293.3 mbb/h  |  best_response -773±0  equilibrium -293±0  random +916±0
+[Episode 749999]   actions: call=54% raise=32% fold=0% check=14%  (0s)
+  updates: 212 | policy: 0.00018 | value: 8.77445 | entropy: 0.1944 | approx_kl: 0.00034
+
+----------------------------------------
+  episode      |  799999
+  reward       |  -769.2784200648093
+----------------------------------------
+[Episode 799999] panel min -769.3  mean -295.9 mbb/h  |  best_response -769±0  equilibrium -296±0  random +923±0
+[Episode 799999]   actions: call=53% raise=33% fold=0% check=14%  (0s)
+  updates: 226 | policy: -0.00017 | value: 9.03204 | entropy: 0.1995 | approx_kl: 0.00078
+
+----------------------------------------
+  episode      |  849999
+  reward       |  -776.8327342765917
+----------------------------------------
+[Episode 849999] panel min -776.8  mean -293.9 mbb/h  |  best_response -777±0  equilibrium -294±0  random +921±0
+[Episode 849999]   actions: call=54% raise=33% fold=0% check=14%  (0s)
+  updates: 241 | policy: -0.00035 | value: 8.35581 | entropy: 0.1885 | approx_kl: 0.00091
+
+----------------------------------------
+  episode      |  899999
+  reward       |  -766.9353966728885
+----------------------------------------
+[Episode 899999] panel min -766.9  mean -289.9 mbb/h  |  best_response -767±0  equilibrium -290±0  random +918±0
+[Episode 899999]   actions: call=53% raise=33% fold=1% check=13%  (0s)
+  updates: 255 | policy: -0.00028 | value: 8.61679 | entropy: 0.1939 | approx_kl: 0.00050
+
+----------------------------------------
+  episode      |  949999
+  reward       |  -662.3482223218587
+----------------------------------------
+[Episode 949999] panel min -662.3  mean -241.9 mbb/h  |  best_response -662±0  equilibrium -242±0  random +845±0
+[Episode 949999]   actions: call=50% raise=33% fold=5% check=12%  (0s)
+  updates: 269 | policy: -0.00074 | value: 8.30881 | entropy: 0.3124 | approx_kl: 0.00182
+
+----------------------------------------
+  episode      |  999999
+  reward       |  -533.4494782812677
+----------------------------------------
+[Episode 999999] panel min -533.4  mean -144.2 mbb/h  |  best_response -533±0  equilibrium -144±0  random +762±0
+[Episode 999999]   actions: call=41% raise=33% fold=13% check=13%  (0s)
+  updates: 280 | policy: -0.00139 | value: 6.03136 | entropy: 0.3910 | approx_kl: 0.00127
+
+Logs saved in experiments\tune\leduc_ppo_v1\extra_seeds\trial_27\seed_1046/
+
+Model saved to experiments\tune\leduc_ppo_v1\extra_seeds\trial_27\seed_1046/
+Learning curve saved to experiments\tune\leduc_ppo_v1\extra_seeds\trial_27\seed_1046/fig.png

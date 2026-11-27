@@ -1,0 +1,34 @@
+{
+ "panel": {
+  "min": -356.35,
+  "mean": -54.510000000000005,
+  "members": {
+   "random": 937.75,
+   "station": 292.3,
+   "maniac": 390.2,
+   "nit": -281.9,
+   "tag": -356.35,
+   "lag": -316.8
+  },
+  "actions": {
+   "call": 0.2682244584683609,
+   "raise": 0.3590368980612883,
+   "fold": 0.12163283870600944,
+   "check": 0.25110580476434136
+  }
+ },
+ "lbr": {
+  "mean": 603.55,
+  "se": 37.66944088854215
+ },
+ "spec": {
+  "game": "limit",
+  "variant": "current1",
+  "kind": "deepcfr",
+  "algo": "deepcfr",
+  "agent": "deepcfr_s1043",
+  "seed": 1043,
+  "ckpt": "experiments/tune/deepcfr_v1/finalists/trial_27/seed_1043"
+ },
+ "seconds": 425.1535928249359
+}

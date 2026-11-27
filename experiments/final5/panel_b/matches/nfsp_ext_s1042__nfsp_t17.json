@@ -1,0 +1,12 @@
+{
+ "agent": "nfsp_ext_s1042",
+ "algo": "nfsp_ext",
+ "seed": 1042,
+ "opponent": "nfsp_t17",
+ "group": "learned",
+ "mean": 126.625,
+ "se": 84.05057810346852,
+ "deals": 2000,
+ "seconds": 6.583710193634033,
+ "eval_seed": 60000000
+}

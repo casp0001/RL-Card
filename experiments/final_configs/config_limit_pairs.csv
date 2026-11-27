@@ -1,0 +1,7 @@
+pair (first vs second),winners h2h,first wins (config pairs),first wins by >2 SE,second wins by >2 SE,first wins (agent pairs),first has lower LBR (config pairs),first has lower LBR (agent pairs),h2h of the 9 config pairs
+DQN vs PPO,-83 +/- 52,5/9,1/9,0/9,44/81,0/9,8/81,-83 +213 -21 +9 +313 -237 -25 +307 +130
+DQN vs NFSP,-149 +/- 52,3/9,0/9,3/9,20/81,6/9,59/81,-149 -187 -134 -421 -448 -396 +28 +23 +26
+DQN vs Deep CFR,-141 +/- 34,0/9,0/9,7/9,3/81,0/9,0/81,-141 -312 -150 -284 -492 -288 -151 -276 -142
+PPO vs NFSP,-8 +/- 39,3/9,0/9,0/9,41/81,9/9,81/81,-8 -27 -31 -234 -253 -241 +51 +69 +111
+PPO vs Deep CFR,+65 +/- 42,2/9,0/9,6/9,15/81,0/9,11/81,+65 -63 +56 -89 -144 -102 -123 -311 -130
+NFSP vs Deep CFR,-167 +/- 49,0/9,0/9,9/9,0/81,0/9,0/81,-167 -342 -177 -190 -377 -194 -204 -347 -179

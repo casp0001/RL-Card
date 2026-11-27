@@ -1,0 +1,12 @@
+{
+ "agent": "deepcfr_s1046",
+ "algo": "deepcfr",
+ "seed": 1046,
+ "opponent": "nfsp_t44",
+ "group": "learned",
+ "mean": 278.25,
+ "se": 73.33725277832909,
+ "deals": 2000,
+ "seconds": 15.437103271484375,
+ "eval_seed": 60000000
+}

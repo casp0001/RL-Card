@@ -1,0 +1,21 @@
+{
+ "exploitability": 1024.3425194979045,
+ "vs_equilibrium": -112.16397277333387,
+ "vs_random": 760.3475640655068,
+ "actions": {
+  "call": 0.3769866905783879,
+  "raise": 0.334058189437868,
+  "fold": 0.09906628551620249,
+  "check": 0.18988883446754157
+ },
+ "spec": {
+  "game": "leduc",
+  "variant": "reference",
+  "kind": "ppo",
+  "algo": "ppo",
+  "agent": "leduc_ppo_s1043",
+  "seed": 1043,
+  "ckpt": "experiments\\tune\\leduc_ppo_v1\\finalists\\trial_27\\seed_1043"
+ },
+ "seconds": 31.742441654205322
+}

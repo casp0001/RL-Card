@@ -1,0 +1,17 @@
+19:15:13 started experiments\tune\dqn_v1\extra_seeds\trial_7\seed_1045
+19:15:13 started experiments\tune\dqn_v1\extra_seeds\trial_7\seed_1046
+19:15:13 started experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1045
+19:15:13 started experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046
+03:16:44 started experiments\tune\nfsp_v3\extra_seeds\trial_33\seed_1045
+03:19:44 started experiments\tune\nfsp_v3\extra_seeds\trial_33\seed_1046
+03:25:14 started experiments\tune\leduc_dqn_v1\extra_seeds\trial_22\seed_1045
+03:29:44 started experiments\tune\leduc_dqn_v1\extra_seeds\trial_22\seed_1046
+05:19:14 started experiments\tune\ppo_v2\extra_seeds\trial_35\seed_1045
+05:24:14 started experiments\tune\ppo_v2\extra_seeds\trial_35\seed_1046
+05:48:14 started experiments\tune\leduc_nfsp_v1\extra_seeds\trial_27\seed_1045
+05:57:44 started experiments\tune\leduc_nfsp_v1\extra_seeds\trial_27\seed_1046
+05:58:14 started experiments\tune\leduc_ppo_v1\extra_seeds\trial_27\seed_1045
+05:59:14 started experiments\tune\leduc_ppo_v1\extra_seeds\trial_27\seed_1046
+06:16:44 started experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045
+06:18:14 started experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1046
+06:43:14 all runs finished

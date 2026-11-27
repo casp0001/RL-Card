@@ -1,0 +1,32 @@
+{
+ "ablation": "ppo_hand_strength",
+ "study": "ppo_v2",
+ "trial": 35,
+ "seed": 1042,
+ "budget": 1000000,
+ "change": {
+  "obs": "rich_hs"
+ },
+ "params": {
+  "lr": 0.0004622276610035371,
+  "update_every": 4096,
+  "num_epochs": 4,
+  "batch_size": 1024,
+  "clip_range": 0.18554120609176747,
+  "entropy_coef": 0.01690513363604953,
+  "opponent_update_every": 9321
+ },
+ "history": [
+  -756.5,
+  -422.0,
+  -463.0,
+  -408.5,
+  -1412.0,
+  -610.0,
+  -226.0,
+  -5428.0,
+  -124.0,
+  -171.0
+ ],
+ "hours": 2.790608799987369
+}

@@ -1,0 +1,21 @@
+{
+ "exploitability": 1266.6666666666665,
+ "vs_equilibrium": -77.27373838805347,
+ "vs_random": 786.7283950617282,
+ "actions": {
+  "call": 0.4063917927415662,
+  "raise": 0.3064438242157664,
+  "fold": 0.0985701827829182,
+  "check": 0.1885942002597492
+ },
+ "spec": {
+  "game": "leduc",
+  "variant": "greedy",
+  "kind": "ppo",
+  "algo": "ppo",
+  "agent": "leduc_ppo_s1043",
+  "seed": 1043,
+  "ckpt": "experiments\\tune\\leduc_ppo_v1\\finalists\\trial_27\\seed_1043"
+ },
+ "seconds": 29.48177409172058
+}

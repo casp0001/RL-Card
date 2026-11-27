@@ -16,6 +16,7 @@ Kinds:
     dqn, nfsp, deepcfr, ppo     need --ckpt (file, or a run directory)
     tag, nit, lag               EquityAgent presets (eval_panel.py)
     honest, station, maniac, random
+    chart, trapper, weaktight   panel B (panel_b.py)
 '''
 
 import os
@@ -24,13 +25,13 @@ import numpy as np
 import torch
 
 import rlcard_patches  # noqa: F401
-from obs_encoding import encoding_of_dim, obs_key
+from obs_encoding import encoding_of_dim, obs_key, observation
 
 NUM_ACTIONS = 4
 CALL, RAISE, FOLD, CHECK = 0, 1, 2, 3
 
 CHECKPOINT_KINDS = ('dqn', 'nfsp', 'deepcfr', 'ppo')
-RULE_KINDS = ('tag', 'nit', 'lag', 'honest', 'station', 'maniac', 'random')
+RULE_KINDS = ('tag', 'nit', 'lag', 'honest', 'station', 'maniac', 'random', 'chart', 'trapper', 'weaktight')
 KINDS = CHECKPOINT_KINDS + RULE_KINDS
 
 
@@ -60,8 +61,9 @@ class Policy(object):
     ''' Base class: subclasses implement probs (and probs_batch_obs if batched).
 
     Neural policies know which observation encoding their network was trained
-    on ('rlcard' or 'rich', from its input size) and read it from the matching
-    state key (state['obs'] or state['obs_rich']), so they play correctly in
+    on ('rlcard', 'rich' or 'rich_hs', from its input size) and read it from the
+    matching state key (state['obs'] or state['obs_rich']; 'rich_hs' adds the
+    hand-strength features, obs_encoding.observation), so they play correctly in
     any limit-holdem env. '''
     use_raw = False
     batched = False
@@ -75,7 +77,7 @@ class Policy(object):
 
     def probs(self, state):
         legal = list(state['legal_actions'])
-        obs = np.asarray(state[self.obs_key], dtype=np.float32)[None]
+        obs = np.asarray(observation(self.encoding, state), dtype=np.float32)[None]
         return self.probs_batch_obs(obs, legal)[0]
 
     def eval_step(self, state):
@@ -363,6 +365,9 @@ def load_policy(kind, ckpt=None, device=None):
         return EquityPolicy(EquityAgent(seed=0, **params), kind)
     if kind == 'honest':
         return HonestPolicy()
+    if kind in ('chart', 'trapper', 'weaktight'):
+        import panel_b                       # panel B: exact action probabilities, like EquityAgent
+        return EquityPolicy(panel_b.make(kind, seed=0), kind)
     if kind in ('station', 'maniac'):
         from eval_panel import FixedPolicyAgent
         order = [CHECK, CALL] if kind == 'station' else [RAISE, CALL, CHECK]

@@ -1,0 +1,147 @@
+
+----------------------------------------
+  episode      |  99999
+  reward       |  -1276.51339201138
+----------------------------------------
+[Episode 99999] avg policy: panel min -1276.5  mean -515.8 mbb/h  |  best_response -1277±0  equilibrium -516±0  random +998±0
+[Episode 99999] avg policy:   actions: call=17% raise=63% fold=5% check=16%  (23s)
+
+----------------------------------------
+  episode      |  199999
+  reward       |  -853.9735347002579
+----------------------------------------
+[Episode 199999] avg policy: panel min -854.0  mean -325.4 mbb/h  |  best_response -854±0  equilibrium -325±0  random +1066±0
+[Episode 199999] avg policy:   actions: call=26% raise=49% fold=6% check=19%  (0s)
+
+----------------------------------------
+  episode      |  299999
+  reward       |  -714.2215087579882
+----------------------------------------
+[Episode 299999] avg policy: panel min -714.2  mean -276.0 mbb/h  |  best_response -714±0  equilibrium -276±0  random +1034±0
+[Episode 299999] avg policy:   actions: call=30% raise=44% fold=7% check=19%  (0s)
+
+----------------------------------------
+  episode      |  399999
+  reward       |  -659.6663727140235
+----------------------------------------
+[Episode 399999] avg policy: panel min -659.7  mean -244.0 mbb/h  |  best_response -660±0  equilibrium -244±0  random +999±0
+[Episode 399999] avg policy:   actions: call=32% raise=42% fold=8% check=19%  (0s)
+
+----------------------------------------
+  episode      |  499999
+  reward       |  -622.0259995658969
+----------------------------------------
+[Episode 499999] avg policy: panel min -622.0  mean -219.5 mbb/h  |  best_response -622±0  equilibrium -219±0  random +960±0
+[Episode 499999] avg policy:   actions: call=33% raise=41% fold=8% check=18%  (0s)
+
+----------------------------------------
+  episode      |  599999
+  reward       |  -560.2315476039538
+----------------------------------------
+[Episode 599999] avg policy: panel min -560.2  mean -205.1 mbb/h  |  best_response -560±0  equilibrium -205±0  random +936±0
+[Episode 599999] avg policy:   actions: call=35% raise=40% fold=8% check=18%  (0s)
+
+----------------------------------------
+  episode      |  699999
+  reward       |  -510.20984999314425
+----------------------------------------
+[Episode 699999] avg policy: panel min -510.2  mean -195.1 mbb/h  |  best_response -510±0  equilibrium -195±0  random +920±0
+[Episode 699999] avg policy:   actions: call=37% raise=38% fold=8% check=17%  (0s)
+
+----------------------------------------
+  episode      |  799999
+  reward       |  -464.29208913363635
+----------------------------------------
+[Episode 799999] avg policy: panel min -464.3  mean -185.2 mbb/h  |  best_response -464±0  equilibrium -185±0  random +910±0
+[Episode 799999] avg policy:   actions: call=38% raise=38% fold=8% check=17%  (0s)
+
+----------------------------------------
+  episode      |  899999
+  reward       |  -439.30265011829647
+----------------------------------------
+[Episode 899999] avg policy: panel min -439.3  mean -184.0 mbb/h  |  best_response -439±0  equilibrium -184±0  random +911±0
+[Episode 899999] avg policy:   actions: call=38% raise=37% fold=8% check=17%  (0s)
+
+----------------------------------------
+  episode      |  999999
+  reward       |  -405.5431580559377
+----------------------------------------
+[Episode 999999] avg policy: panel min -405.5  mean -182.2 mbb/h  |  best_response -406±0  equilibrium -182±0  random +913±0
+[Episode 999999] avg policy:   actions: call=39% raise=37% fold=8% check=17%  (0s)
+
+Checkpoint saved at episode 1000000 to experiments\tune\leduc_nfsp_v1\extra_seeds\trial_27\seed_1045/checkpoints\episode_1000000
+
+----------------------------------------
+  episode      |  1099999
+  reward       |  -373.2095935851473
+----------------------------------------
+[Episode 1099999] avg policy: panel min -373.2  mean -176.8 mbb/h  |  best_response -373±0  equilibrium -177±0  random +911±0
+[Episode 1099999] avg policy:   actions: call=39% raise=36% fold=8% check=17%  (0s)
+
+----------------------------------------
+  episode      |  1199999
+  reward       |  -368.68864556392936
+----------------------------------------
+[Episode 1199999] avg policy: panel min -368.7  mean -176.1 mbb/h  |  best_response -369±0  equilibrium -176±0  random +913±0
+[Episode 1199999] avg policy:   actions: call=39% raise=36% fold=8% check=17%  (0s)
+
+----------------------------------------
+  episode      |  1299999
+  reward       |  -366.2619637296191
+----------------------------------------
+[Episode 1299999] avg policy: panel min -366.3  mean -174.4 mbb/h  |  best_response -366±0  equilibrium -174±0  random +913±0
+[Episode 1299999] avg policy:   actions: call=38% raise=36% fold=8% check=18%  (0s)
+
+----------------------------------------
+  episode      |  1399999
+  reward       |  -367.17618738137816
+----------------------------------------
+[Episode 1399999] avg policy: panel min -367.2  mean -172.3 mbb/h  |  best_response -367±0  equilibrium -172±0  random +919±0
+[Episode 1399999] avg policy:   actions: call=38% raise=36% fold=8% check=18%  (0s)
+
+----------------------------------------
+  episode      |  1499999
+  reward       |  -358.5229468972585
+----------------------------------------
+[Episode 1499999] avg policy: panel min -358.5  mean -168.4 mbb/h  |  best_response -359±0  equilibrium -168±0  random +912±0
+[Episode 1499999] avg policy:   actions: call=38% raise=35% fold=8% check=18%  (0s)
+
+----------------------------------------
+  episode      |  1599999
+  reward       |  -370.5337879521461
+----------------------------------------
+[Episode 1599999] avg policy: panel min -370.5  mean -165.0 mbb/h  |  best_response -371±0  equilibrium -165±0  random +917±0
+[Episode 1599999] avg policy:   actions: call=38% raise=35% fold=8% check=19%  (0s)
+
+----------------------------------------
+  episode      |  1699999
+  reward       |  -369.0770061579767
+----------------------------------------
+[Episode 1699999] avg policy: panel min -369.1  mean -166.1 mbb/h  |  best_response -369±0  equilibrium -166±0  random +927±0
+[Episode 1699999] avg policy:   actions: call=38% raise=35% fold=8% check=19%  (0s)
+
+----------------------------------------
+  episode      |  1799999
+  reward       |  -364.28192727345004
+----------------------------------------
+[Episode 1799999] avg policy: panel min -364.3  mean -159.9 mbb/h  |  best_response -364±0  equilibrium -160±0  random +923±0
+[Episode 1799999] avg policy:   actions: call=38% raise=35% fold=8% check=19%  (0s)
+
+----------------------------------------
+  episode      |  1899999
+  reward       |  -369.03994929158387
+----------------------------------------
+[Episode 1899999] avg policy: panel min -369.0  mean -160.6 mbb/h  |  best_response -369±0  equilibrium -161±0  random +926±0
+[Episode 1899999] avg policy:   actions: call=37% raise=35% fold=8% check=20%  (0s)
+
+----------------------------------------
+  episode      |  1999999
+  reward       |  -374.40696252014175
+----------------------------------------
+[Episode 1999999] avg policy: panel min -374.4  mean -159.1 mbb/h  |  best_response -374±0  equilibrium -159±0  random +931±0
+[Episode 1999999] avg policy:   actions: call=37% raise=35% fold=8% check=20%  (0s)
+
+Logs saved in experiments\tune\leduc_nfsp_v1\extra_seeds\trial_27\seed_1045/
+
+Model saved to experiments\tune\leduc_nfsp_v1\extra_seeds\trial_27\seed_1045/
+Learning curve saved to experiments\tune\leduc_nfsp_v1\extra_seeds\trial_27\seed_1045/fig.png

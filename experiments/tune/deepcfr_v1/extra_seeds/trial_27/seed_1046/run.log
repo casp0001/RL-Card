@@ -1,0 +1,123 @@
+0/200 complete.1/200 complete.2/200 complete.3/200 complete.4/200 complete.5/200 complete.6/200 complete.7/200 complete.8/200 complete.9/200 complete.
+Checkpoint saved at episode 10 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_10
+10/200 complete.11/200 complete.12/200 complete.13/200 complete.14/200 complete.15/200 complete.16/200 complete.17/200 complete.18/200 complete.
+----------------------------------------
+  episode      |  19
+  reward       |  -1143.0
+----------------------------------------
+[Iteration 19] panel min -1143.0  mean -700.0 mbb/h  |  random +1077±101  station -70±70  maniac -1090±261  nit -308±103  tag -890±127  lag -1143±148
+[Iteration 19]   actions: call=22% raise=58% fold=10% check=10%  (32s)
+  last-step weighted losses  adv: 13.790176  policy: 0.012421
+19/200 complete.
+Checkpoint saved at episode 20 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_20
+20/200 complete.21/200 complete.22/200 complete.23/200 complete.24/200 complete.25/200 complete.26/200 complete.27/200 complete.28/200 complete.29/200 complete.
+Checkpoint saved at episode 30 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_30
+30/200 complete.31/200 complete.32/200 complete.33/200 complete.34/200 complete.35/200 complete.36/200 complete.37/200 complete.38/200 complete.
+----------------------------------------
+  episode      |  39
+  reward       |  -715.0
+----------------------------------------
+[Iteration 39] panel min -715.0  mean -374.4 mbb/h  |  random +1482±107  station -32±70  maniac -262±267  nit -244±116  tag -620±136  lag -715±147
+[Iteration 39]   actions: call=19% raise=70% fold=7% check=3%  (17s)
+  last-step weighted losses  adv: 19.843535  policy: 0.013459
+39/200 complete.
+Checkpoint saved at episode 40 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_40
+40/200 complete.41/200 complete.42/200 complete.43/200 complete.44/200 complete.45/200 complete.46/200 complete.47/200 complete.48/200 complete.49/200 complete.
+Checkpoint saved at episode 50 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_50
+50/200 complete.51/200 complete.52/200 complete.53/200 complete.54/200 complete.55/200 complete.56/200 complete.57/200 complete.58/200 complete.
+----------------------------------------
+  episode      |  59
+  reward       |  -605.5
+----------------------------------------
+[Iteration 59] panel min -605.5  mean -240.1 mbb/h  |  random +1494±103  station +105±71  maniac +219±265  nit -316±114  tag -603±137  lag -606±156
+[Iteration 59]   actions: call=20% raise=70% fold=7% check=3%  (13s)
+  last-step weighted losses  adv: 21.209908  policy: 0.015677
+59/200 complete.
+Checkpoint saved at episode 60 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_60
+60/200 complete.61/200 complete.62/200 complete.63/200 complete.64/200 complete.65/200 complete.66/200 complete.67/200 complete.68/200 complete.69/200 complete.
+Checkpoint saved at episode 70 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_70
+70/200 complete.71/200 complete.72/200 complete.73/200 complete.74/200 complete.75/200 complete.76/200 complete.77/200 complete.78/200 complete.
+----------------------------------------
+  episode      |  79
+  reward       |  -522.5
+----------------------------------------
+[Iteration 79] panel min -522.5  mean -143.6 mbb/h  |  random +1185±101  station +182±81  maniac +480±265  nit -478±104  tag -522±130  lag -380±144
+[Iteration 79]   actions: call=25% raise=57% fold=9% check=9%  (14s)
+  last-step weighted losses  adv: 19.127771  policy: 0.017523
+79/200 complete.
+Checkpoint saved at episode 80 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_80
+80/200 complete.81/200 complete.82/200 complete.83/200 complete.84/200 complete.85/200 complete.86/200 complete.87/200 complete.88/200 complete.89/200 complete.
+Checkpoint saved at episode 90 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_90
+90/200 complete.91/200 complete.92/200 complete.93/200 complete.94/200 complete.95/200 complete.96/200 complete.97/200 complete.98/200 complete.
+----------------------------------------
+  episode      |  99
+  reward       |  -603.0
+----------------------------------------
+[Iteration 99] panel min -603.0  mean -141.5 mbb/h  |  random +1216±91  station +116±90  maniac +778±242  nit -490±94  tag -603±121  lag -508±132
+[Iteration 99]   actions: call=28% raise=47% fold=10% check=15%  (13s)
+  last-step weighted losses  adv: 17.062579  policy: 0.018296
+99/200 complete.
+Checkpoint saved at episode 100 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_100
+100/200 complete.101/200 complete.102/200 complete.103/200 complete.104/200 complete.105/200 complete.106/200 complete.107/200 complete.108/200 complete.109/200 complete.
+Checkpoint saved at episode 110 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_110
+110/200 complete.111/200 complete.112/200 complete.113/200 complete.114/200 complete.115/200 complete.116/200 complete.117/200 complete.118/200 complete.
+----------------------------------------
+  episode      |  119
+  reward       |  -538.0
+----------------------------------------
+[Iteration 119] panel min -538.0  mean -94.3 mbb/h  |  random +1046±82  station +150±81  maniac +811±223  nit -435±85  tag -538±115  lag -460±129
+[Iteration 119]   actions: call=32% raise=39% fold=10% check=19%  (14s)
+  last-step weighted losses  adv: 15.410701  policy: 0.018478
+119/200 complete.
+Checkpoint saved at episode 120 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_120
+120/200 complete.121/200 complete.122/200 complete.123/200 complete.124/200 complete.125/200 complete.126/200 complete.127/200 complete.128/200 complete.129/200 complete.
+Checkpoint saved at episode 130 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_130
+130/200 complete.131/200 complete.132/200 complete.133/200 complete.134/200 complete.135/200 complete.136/200 complete.137/200 complete.138/200 complete.
+----------------------------------------
+  episode      |  139
+  reward       |  -527.0
+----------------------------------------
+[Iteration 139] panel min -527.0  mean +18.9 mbb/h  |  random +1024±77  station +331±81  maniac +993±224  nit -373±81  tag -527±100  lag -330±124
+[Iteration 139]   actions: call=34% raise=37% fold=10% check=19%  (16s)
+  last-step weighted losses  adv: 14.589432  policy: 0.020018
+139/200 complete.
+Checkpoint saved at episode 140 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_140
+140/200 complete.141/200 complete.142/200 complete.143/200 complete.144/200 complete.145/200 complete.146/200 complete.147/200 complete.148/200 complete.149/200 complete.
+Checkpoint saved at episode 150 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_150
+150/200 complete.151/200 complete.152/200 complete.153/200 complete.154/200 complete.155/200 complete.156/200 complete.157/200 complete.158/200 complete.
+----------------------------------------
+  episode      |  159
+  reward       |  -552.5
+----------------------------------------
+[Iteration 159] panel min -552.5  mean -38.4 mbb/h  |  random +991±78  station +314±82  maniac +872±227  nit -336±79  tag -552±107  lag -490±121
+[Iteration 159]   actions: call=33% raise=39% fold=10% check=19%  (12s)
+  last-step weighted losses  adv: 14.591802  policy: 0.021117
+159/200 complete.
+Checkpoint saved at episode 160 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_160
+160/200 complete.161/200 complete.162/200 complete.163/200 complete.164/200 complete.165/200 complete.166/200 complete.167/200 complete.168/200 complete.169/200 complete.
+Checkpoint saved at episode 170 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_170
+170/200 complete.171/200 complete.172/200 complete.173/200 complete.174/200 complete.175/200 complete.176/200 complete.177/200 complete.178/200 complete.
+----------------------------------------
+  episode      |  179
+  reward       |  -405.0
+----------------------------------------
+[Iteration 179] panel min -405.0  mean -5.7 mbb/h  |  random +896±81  station +346±78  maniac +681±215  nit -306±79  tag -405±103  lag -344±118
+[Iteration 179]   actions: call=33% raise=37% fold=11% check=19%  (13s)
+  last-step weighted losses  adv: 14.121798  policy: 0.022471
+179/200 complete.
+Checkpoint saved at episode 180 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_180
+180/200 complete.181/200 complete.182/200 complete.183/200 complete.184/200 complete.185/200 complete.186/200 complete.187/200 complete.188/200 complete.189/200 complete.
+Checkpoint saved at episode 190 to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/checkpoints\episode_190
+190/200 complete.191/200 complete.192/200 complete.193/200 complete.194/200 complete.195/200 complete.196/200 complete.197/200 complete.198/200 complete.
+----------------------------------------
+  episode      |  199
+  reward       |  -408.5
+----------------------------------------
+[Iteration 199] panel min -408.5  mean +51.8 mbb/h  |  random +1004±81  station +412±80  maniac +842±229  nit -288±88  tag -408±106  lag -298±121
+[Iteration 199]   actions: call=33% raise=39% fold=9% check=19%  (12s)
+  last-step weighted losses  adv: 13.913770  policy: 0.022550
+199/200 complete.
+Logs saved in experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/
+
+Model saved to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/
+Learning curve saved to experiments\tune\deepcfr_v1\extra_seeds\trial_27\seed_1046/fig.png

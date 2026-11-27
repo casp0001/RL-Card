@@ -1,0 +1,29 @@
+{
+ "study": "dqn_v1",
+ "trial": 7,
+ "seed": 1045,
+ "budget": 1000000,
+ "params": {
+  "lr": 1.0339910411294462e-05,
+  "batch_size": 512,
+  "mlp_layers": "256 256",
+  "epsilon_decay_steps": 321427,
+  "epsilon_end": 0.02028445965557619,
+  "replay_memory_size": 331814,
+  "opponent_update_every": 4186,
+  "update_target_every": 666
+ },
+ "history": [
+  -1912.5,
+  -1891.0,
+  -1153.0,
+  -744.5,
+  -1083.5,
+  -1196.0,
+  -1060.5,
+  -1005.5,
+  -1004.0,
+  -1088.0
+ ],
+ "hours": 8.236124840180079
+}

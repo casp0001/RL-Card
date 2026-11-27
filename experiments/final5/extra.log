@@ -1,0 +1,112 @@
+2026-11-27 06:47:02  174 matches, 126 already done, 4 at once
+06:48:04  done   ppo_s1046__nit  (1 min so far)
+06:48:08  done   ppo_s1045__nit  (1 min so far)
+06:48:10  done   dqn_s1045__nit  (1 min so far)
+06:48:12  done   dqn_s1046__nit  (1 min so far)
+06:49:10  done   nfsp_s1045__nit  (2 min so far)
+06:49:12  done   deepcfr_s1045__nit  (2 min so far)
+06:49:16  done   nfsp_s1046__nit  (2 min so far)
+06:49:16  done   deepcfr_s1046__nit  (2 min so far)
+06:50:28  done   ppo_s1045__tag  (3 min so far)
+06:50:30  done   ppo_s1046__tag  (3 min so far)
+06:50:34  done   dqn_s1045__tag  (4 min so far)
+06:50:36  done   dqn_s1046__tag  (4 min so far)
+06:51:46  done   deepcfr_s1045__tag  (5 min so far)
+06:51:46  done   deepcfr_s1046__tag  (5 min so far)
+06:51:50  done   nfsp_s1046__tag  (5 min so far)
+06:51:52  done   nfsp_s1045__tag  (5 min so far)
+06:53:06  done   ppo_s1045__lag  (6 min so far)
+06:53:12  done   ppo_s1046__lag  (6 min so far)
+06:53:16  done   dqn_s1046__lag  (6 min so far)
+06:53:24  done   dqn_s1045__lag  (6 min so far)
+06:54:42  done   deepcfr_s1045__lag  (8 min so far)
+06:54:44  done   nfsp_s1045__lag  (8 min so far)
+06:54:44  done   nfsp_s1046__lag  (8 min so far)
+06:54:46  done   deepcfr_s1046__lag  (8 min so far)
+06:55:44  done   dqn_s1045__random  (9 min so far)
+06:55:44  done   ppo_s1045__random  (9 min so far)
+06:55:46  done   ppo_s1046__random  (9 min so far)
+06:55:48  done   dqn_s1046__random  (9 min so far)
+06:56:42  done   deepcfr_s1045__random  (10 min so far)
+06:56:44  done   nfsp_s1046__random  (10 min so far)
+06:56:44  done   deepcfr_s1046__random  (10 min so far)
+06:56:46  done   nfsp_s1045__random  (10 min so far)
+06:58:04  done   dqn_s1045__station  (11 min so far)
+06:58:04  done   ppo_s1045__station  (11 min so far)
+06:58:06  done   dqn_s1046__station  (11 min so far)
+06:58:06  done   ppo_s1046__station  (11 min so far)
+06:59:22  done   nfsp_s1046__station  (12 min so far)
+06:59:22  done   deepcfr_s1045__station  (12 min so far)
+06:59:24  done   nfsp_s1045__station  (12 min so far)
+06:59:24  done   deepcfr_s1046__station  (12 min so far)
+07:00:46  done   ppo_s1045__maniac  (14 min so far)
+07:00:50  done   ppo_s1046__maniac  (14 min so far)
+07:01:04  done   dqn_s1045__maniac  (14 min so far)
+07:01:08  done   dqn_s1046__maniac  (14 min so far)
+07:02:26  done   deepcfr_s1045__maniac  (15 min so far)
+07:02:36  done   nfsp_s1045__maniac  (16 min so far)
+07:02:36  done   deepcfr_s1046__maniac  (16 min so far)
+07:02:44  done   nfsp_s1046__maniac  (16 min so far)
+all matches done in 0.3 h; writing the report
+174 matches -> C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5\panel_style/panel_style.md, .csv, .tex and panel_style_agents.csv
+174 matches -> C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5\panel_style/panel_style.md, .csv, .tex and panel_style_agents.csv
+29 agents x 11 opponents (chart, trapper, weaktight, dqn_t0, dqn_t19, ppo_t0, ppo_t32, nfsp_t17, nfsp_t44, deepcfr_t0, deepcfr_t24) = 319 matches, 231 done; 8 agents to play
+07:02:46  started dqn_s1045
+07:02:46  started dqn_s1046
+07:02:47  started ppo_s1045
+07:02:47  started ppo_s1046
+07:06:05  started nfsp_s1045
+07:06:07  started nfsp_s1046
+07:06:35  started deepcfr_s1045
+07:06:37  started deepcfr_s1046
+all agents done in 0.1 h; writing the report
+Traceback (most recent call last):
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5_tools.py", line 189, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5_tools.py", line 183, in main
+    run_module(key, argv)
+    ~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5_tools.py", line 61, in run_module
+    mod.main()
+    ~~~~~~~~^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\run_panel_b.py", line 287, in main
+    cmd_run(a)
+    ~~~~~~~^^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\run_panel_b.py", line 147, in cmd_run
+    cmd_report(a)
+    ~~~~~~~~~~^^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\run_panel_b.py", line 200, in cmd_report
+    'panel_min': tasks[f'panel:{e["name"]}']['min'],
+                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'panel:dqn_s1045'
+65 jobs, 57 done, 8 to run
+07:10:08  started limit__best_response__nfsp_s1045
+07:10:08  started limit__best_response__nfsp_s1046
+07:10:08  started limit__current0__deepcfr_s1045
+07:10:08  started limit__current0__deepcfr_s1046
+07:17:32  started limit__current1__deepcfr_s1045
+07:18:02  started limit__current1__deepcfr_s1046
+07:19:12  started limit__greedy__ppo_s1045
+07:19:16  started limit__greedy__ppo_s1046
+all jobs done
+Traceback (most recent call last):
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5_tools.py", line 189, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5_tools.py", line 183, in main
+    run_module(key, argv)
+    ~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\final5_tools.py", line 61, in run_module
+    mod.main()
+    ~~~~~~~~^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\run_extra_evals.py", line 355, in main
+    cmd_run(a)
+    ~~~~~~~^^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\run_extra_evals.py", line 246, in cmd_run
+    cmd_report(a)
+    ~~~~~~~~~~^^^
+  File "C:\Users\Petr.Cesar\Documents\bakacode\RL-Card\experiments\run_extra_evals.py", line 284, in cmd_report
+    ref = [tasks[f'panel:{n}'] for n in agents]
+           ~~~~~^^^^^^^^^^^^^^
+KeyError: 'panel:deepcfr_s1045'

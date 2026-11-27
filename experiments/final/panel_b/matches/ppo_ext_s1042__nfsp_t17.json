@@ -1,0 +1,12 @@
+{
+ "agent": "ppo_ext_s1042",
+ "algo": "ppo_ext",
+ "seed": 1042,
+ "opponent": "nfsp_t17",
+ "group": "learned",
+ "mean": 32.75,
+ "se": 66.12459791919333,
+ "deals": 2000,
+ "seconds": 6.333447456359863,
+ "eval_seed": 60000000
+}

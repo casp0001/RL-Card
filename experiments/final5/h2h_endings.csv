@@ -1,0 +1,22 @@
+match,showdown,first folds,second folds,first wins at showdown,first wins without showdown
+dqn vs ppo,26%,38%,35%,+129,-303
+dqn vs ppo_ext,30%,37%,32%,-21,-265
+dqn vs nfsp,38%,38%,24%,+822,-994
+dqn vs nfsp_ext,39%,40%,21%,+685,-909
+dqn vs deepcfr,35%,33%,32%,+301,-493
+dqn vs deepcfr_ext,30%,37%,33%,+338,-639
+ppo vs ppo_ext,30%,37%,33%,-108,-49
+ppo vs nfsp,38%,38%,24%,+667,-594
+ppo vs nfsp_ext,36%,38%,26%,+482,-390
+ppo vs deepcfr,33%,30%,37%,+213,-108
+ppo vs deepcfr_ext,30%,36%,34%,+261,-269
+ppo_ext vs nfsp,39%,37%,24%,+869,-691
+ppo_ext vs nfsp_ext,38%,37%,26%,+698,-494
+ppo_ext vs deepcfr,35%,29%,37%,+307,-126
+ppo_ext vs deepcfr_ext,32%,33%,34%,+345,-229
+nfsp vs nfsp_ext,53%,24%,24%,-386,+135
+nfsp vs deepcfr,44%,21%,35%,-453,+272
+nfsp vs deepcfr_ext,43%,22%,35%,-495,+352
+nfsp_ext vs deepcfr,43%,21%,36%,-262,+151
+nfsp_ext vs deepcfr_ext,41%,24%,35%,-300,+160
+deepcfr vs deepcfr_ext,37%,35%,28%,-15,-108

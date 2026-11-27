@@ -1,0 +1,223 @@
+0/300 complete.1/300 complete.2/300 complete.3/300 complete.4/300 complete.5/300 complete.6/300 complete.7/300 complete.8/300 complete.9/300 complete.
+Checkpoint saved at episode 10 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_10
+10/300 complete.11/300 complete.12/300 complete.13/300 complete.
+----------------------------------------
+  episode      |  14
+  reward       |  -239.7884042161323
+----------------------------------------
+[Iteration 14] panel min -239.8  mean -83.3 mbb/h  |  best_response -240±0  equilibrium -83±0  random +675±0
+[Iteration 14]   actions: call=30% raise=34% fold=19% check=17%  (23s)
+  last-step weighted losses  adv: 1.755193  policy: 0.024037
+14/300 complete.15/300 complete.16/300 complete.17/300 complete.18/300 complete.19/300 complete.
+Checkpoint saved at episode 20 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_20
+20/300 complete.21/300 complete.22/300 complete.23/300 complete.24/300 complete.25/300 complete.26/300 complete.27/300 complete.28/300 complete.
+----------------------------------------
+  episode      |  29
+  reward       |  -185.46383207113493
+----------------------------------------
+[Iteration 29] panel min -185.5  mean -43.6 mbb/h  |  best_response -185±0  equilibrium -44±0  random +660±0
+[Iteration 29]   actions: call=30% raise=33% fold=17% check=19%  (0s)
+  last-step weighted losses  adv: 1.665563  policy: 0.023747
+29/300 complete.
+Checkpoint saved at episode 30 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_30
+30/300 complete.31/300 complete.32/300 complete.33/300 complete.34/300 complete.35/300 complete.36/300 complete.37/300 complete.38/300 complete.39/300 complete.
+Checkpoint saved at episode 40 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_40
+40/300 complete.41/300 complete.42/300 complete.43/300 complete.
+----------------------------------------
+  episode      |  44
+  reward       |  -191.40599370943912
+----------------------------------------
+[Iteration 44] panel min -191.4  mean -39.2 mbb/h  |  best_response -191±0  equilibrium -39±0  random +693±0
+[Iteration 44]   actions: call=31% raise=33% fold=16% check=19%  (0s)
+  last-step weighted losses  adv: 1.820477  policy: 0.026482
+44/300 complete.45/300 complete.46/300 complete.47/300 complete.48/300 complete.49/300 complete.
+Checkpoint saved at episode 50 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_50
+50/300 complete.51/300 complete.52/300 complete.53/300 complete.54/300 complete.55/300 complete.56/300 complete.57/300 complete.58/300 complete.
+----------------------------------------
+  episode      |  59
+  reward       |  -192.70239279993234
+----------------------------------------
+[Iteration 59] panel min -192.7  mean -38.2 mbb/h  |  best_response -193±0  equilibrium -38±0  random +727±0
+[Iteration 59]   actions: call=34% raise=31% fold=14% check=20%  (0s)
+  last-step weighted losses  adv: 1.567507  policy: 0.020902
+59/300 complete.
+Checkpoint saved at episode 60 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_60
+60/300 complete.61/300 complete.62/300 complete.63/300 complete.64/300 complete.65/300 complete.66/300 complete.67/300 complete.68/300 complete.69/300 complete.
+Checkpoint saved at episode 70 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_70
+70/300 complete.71/300 complete.72/300 complete.73/300 complete.
+----------------------------------------
+  episode      |  74
+  reward       |  -169.71538421859387
+----------------------------------------
+[Iteration 74] panel min -169.7  mean -30.8 mbb/h  |  best_response -170±0  equilibrium -31±0  random +707±0
+[Iteration 74]   actions: call=35% raise=29% fold=15% check=21%  (0s)
+  last-step weighted losses  adv: 1.579146  policy: 0.023424
+74/300 complete.75/300 complete.76/300 complete.77/300 complete.78/300 complete.79/300 complete.
+Checkpoint saved at episode 80 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_80
+80/300 complete.81/300 complete.82/300 complete.83/300 complete.84/300 complete.85/300 complete.86/300 complete.87/300 complete.88/300 complete.
+----------------------------------------
+  episode      |  89
+  reward       |  -169.53288724064095
+----------------------------------------
+[Iteration 89] panel min -169.5  mean -30.1 mbb/h  |  best_response -170±0  equilibrium -30±0  random +685±0
+[Iteration 89]   actions: call=36% raise=29% fold=15% check=20%  (0s)
+  last-step weighted losses  adv: 1.672717  policy: 0.025563
+89/300 complete.
+Checkpoint saved at episode 90 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_90
+90/300 complete.91/300 complete.92/300 complete.93/300 complete.94/300 complete.95/300 complete.96/300 complete.97/300 complete.98/300 complete.99/300 complete.
+Checkpoint saved at episode 100 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_100
+100/300 complete.101/300 complete.102/300 complete.103/300 complete.
+----------------------------------------
+  episode      |  104
+  reward       |  -197.4304156512391
+----------------------------------------
+[Iteration 104] panel min -197.4  mean -29.1 mbb/h  |  best_response -197±0  equilibrium -29±0  random +708±0
+[Iteration 104]   actions: call=36% raise=29% fold=14% check=20%  (0s)
+  last-step weighted losses  adv: 1.741639  policy: 0.023486
+104/300 complete.105/300 complete.106/300 complete.107/300 complete.108/300 complete.109/300 complete.
+Checkpoint saved at episode 110 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_110
+110/300 complete.111/300 complete.112/300 complete.113/300 complete.114/300 complete.115/300 complete.116/300 complete.117/300 complete.118/300 complete.
+----------------------------------------
+  episode      |  119
+  reward       |  -172.79671879932522
+----------------------------------------
+[Iteration 119] panel min -172.8  mean -29.6 mbb/h  |  best_response -173±0  equilibrium -30±0  random +717±0
+[Iteration 119]   actions: call=36% raise=29% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.805511  policy: 0.026609
+119/300 complete.
+Checkpoint saved at episode 120 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_120
+120/300 complete.121/300 complete.122/300 complete.123/300 complete.124/300 complete.125/300 complete.126/300 complete.127/300 complete.128/300 complete.129/300 complete.
+Checkpoint saved at episode 130 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_130
+130/300 complete.131/300 complete.132/300 complete.133/300 complete.
+----------------------------------------
+  episode      |  134
+  reward       |  -174.22591224902655
+----------------------------------------
+[Iteration 134] panel min -174.2  mean -27.4 mbb/h  |  best_response -174±0  equilibrium -27±0  random +709±0
+[Iteration 134]   actions: call=35% raise=29% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.671281  policy: 0.025696
+134/300 complete.135/300 complete.136/300 complete.137/300 complete.138/300 complete.139/300 complete.
+Checkpoint saved at episode 140 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_140
+140/300 complete.141/300 complete.142/300 complete.143/300 complete.144/300 complete.145/300 complete.146/300 complete.147/300 complete.148/300 complete.
+----------------------------------------
+  episode      |  149
+  reward       |  -190.9105672212009
+----------------------------------------
+[Iteration 149] panel min -190.9  mean -27.8 mbb/h  |  best_response -191±0  equilibrium -28±0  random +696±0
+[Iteration 149]   actions: call=34% raise=30% fold=15% check=21%  (0s)
+  last-step weighted losses  adv: 1.863149  policy: 0.024193
+149/300 complete.
+Checkpoint saved at episode 150 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_150
+150/300 complete.151/300 complete.152/300 complete.153/300 complete.154/300 complete.155/300 complete.156/300 complete.157/300 complete.158/300 complete.159/300 complete.
+Checkpoint saved at episode 160 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_160
+160/300 complete.161/300 complete.162/300 complete.163/300 complete.
+----------------------------------------
+  episode      |  164
+  reward       |  -190.35376517902074
+----------------------------------------
+[Iteration 164] panel min -190.4  mean -31.3 mbb/h  |  best_response -190±0  equilibrium -31±0  random +705±0
+[Iteration 164]   actions: call=35% raise=30% fold=14% check=20%  (0s)
+  last-step weighted losses  adv: 1.702574  policy: 0.023118
+164/300 complete.165/300 complete.166/300 complete.167/300 complete.168/300 complete.169/300 complete.
+Checkpoint saved at episode 170 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_170
+170/300 complete.171/300 complete.172/300 complete.173/300 complete.174/300 complete.175/300 complete.176/300 complete.177/300 complete.178/300 complete.
+----------------------------------------
+  episode      |  179
+  reward       |  -188.31359694685017
+----------------------------------------
+[Iteration 179] panel min -188.3  mean -30.3 mbb/h  |  best_response -188±0  equilibrium -30±0  random +701±0
+[Iteration 179]   actions: call=36% raise=29% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.712347  policy: 0.026974
+179/300 complete.
+Checkpoint saved at episode 180 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_180
+180/300 complete.181/300 complete.182/300 complete.183/300 complete.184/300 complete.185/300 complete.186/300 complete.187/300 complete.188/300 complete.189/300 complete.
+Checkpoint saved at episode 190 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_190
+190/300 complete.191/300 complete.192/300 complete.193/300 complete.
+----------------------------------------
+  episode      |  194
+  reward       |  -175.69226982646882
+----------------------------------------
+[Iteration 194] panel min -175.7  mean -30.0 mbb/h  |  best_response -176±0  equilibrium -30±0  random +718±0
+[Iteration 194]   actions: call=37% raise=29% fold=13% check=21%  (0s)
+  last-step weighted losses  adv: 1.643709  policy: 0.027658
+194/300 complete.195/300 complete.196/300 complete.197/300 complete.198/300 complete.199/300 complete.
+Checkpoint saved at episode 200 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_200
+200/300 complete.201/300 complete.202/300 complete.203/300 complete.204/300 complete.205/300 complete.206/300 complete.207/300 complete.208/300 complete.
+----------------------------------------
+  episode      |  209
+  reward       |  -179.33998077357845
+----------------------------------------
+[Iteration 209] panel min -179.3  mean -31.4 mbb/h  |  best_response -179±0  equilibrium -31±0  random +712±0
+[Iteration 209]   actions: call=37% raise=29% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.574041  policy: 0.025478
+209/300 complete.
+Checkpoint saved at episode 210 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_210
+210/300 complete.211/300 complete.212/300 complete.213/300 complete.214/300 complete.215/300 complete.216/300 complete.217/300 complete.218/300 complete.219/300 complete.
+Checkpoint saved at episode 220 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_220
+220/300 complete.221/300 complete.222/300 complete.223/300 complete.
+----------------------------------------
+  episode      |  224
+  reward       |  -177.3969421482587
+----------------------------------------
+[Iteration 224] panel min -177.4  mean -28.7 mbb/h  |  best_response -177±0  equilibrium -29±0  random +711±0
+[Iteration 224]   actions: call=37% raise=29% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.752032  policy: 0.027557
+224/300 complete.225/300 complete.226/300 complete.227/300 complete.228/300 complete.229/300 complete.
+Checkpoint saved at episode 230 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_230
+230/300 complete.231/300 complete.232/300 complete.233/300 complete.234/300 complete.235/300 complete.236/300 complete.237/300 complete.238/300 complete.
+----------------------------------------
+  episode      |  239
+  reward       |  -179.7590268858609
+----------------------------------------
+[Iteration 239] panel min -179.8  mean -29.9 mbb/h  |  best_response -180±0  equilibrium -30±0  random +724±0
+[Iteration 239]   actions: call=37% raise=29% fold=13% check=21%  (0s)
+  last-step weighted losses  adv: 1.973652  policy: 0.026400
+239/300 complete.
+Checkpoint saved at episode 240 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_240
+240/300 complete.241/300 complete.242/300 complete.243/300 complete.244/300 complete.245/300 complete.246/300 complete.247/300 complete.248/300 complete.249/300 complete.
+Checkpoint saved at episode 250 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_250
+250/300 complete.251/300 complete.252/300 complete.253/300 complete.
+----------------------------------------
+  episode      |  254
+  reward       |  -159.58359081007217
+----------------------------------------
+[Iteration 254] panel min -159.6  mean -28.6 mbb/h  |  best_response -160±0  equilibrium -29±0  random +722±0
+[Iteration 254]   actions: call=37% raise=28% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.817466  policy: 0.027439
+254/300 complete.255/300 complete.256/300 complete.257/300 complete.258/300 complete.259/300 complete.
+Checkpoint saved at episode 260 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_260
+260/300 complete.261/300 complete.262/300 complete.263/300 complete.264/300 complete.265/300 complete.266/300 complete.267/300 complete.268/300 complete.
+----------------------------------------
+  episode      |  269
+  reward       |  -156.03990784627553
+----------------------------------------
+[Iteration 269] panel min -156.0  mean -26.1 mbb/h  |  best_response -156±0  equilibrium -26±0  random +718±0
+[Iteration 269]   actions: call=36% raise=28% fold=14% check=22%  (0s)
+  last-step weighted losses  adv: 1.640795  policy: 0.025616
+269/300 complete.
+Checkpoint saved at episode 270 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_270
+270/300 complete.271/300 complete.272/300 complete.273/300 complete.274/300 complete.275/300 complete.276/300 complete.277/300 complete.278/300 complete.279/300 complete.
+Checkpoint saved at episode 280 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_280
+280/300 complete.281/300 complete.282/300 complete.283/300 complete.
+----------------------------------------
+  episode      |  284
+  reward       |  -175.56065284125154
+----------------------------------------
+[Iteration 284] panel min -175.6  mean -27.0 mbb/h  |  best_response -176±0  equilibrium -27±0  random +712±0
+[Iteration 284]   actions: call=36% raise=30% fold=14% check=21%  (0s)
+  last-step weighted losses  adv: 1.711312  policy: 0.024739
+284/300 complete.285/300 complete.286/300 complete.287/300 complete.288/300 complete.289/300 complete.
+Checkpoint saved at episode 290 to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/checkpoints\episode_290
+290/300 complete.291/300 complete.292/300 complete.293/300 complete.294/300 complete.295/300 complete.296/300 complete.297/300 complete.298/300 complete.
+----------------------------------------
+  episode      |  299
+  reward       |  -161.4539835296193
+----------------------------------------
+[Iteration 299] panel min -161.5  mean -26.9 mbb/h  |  best_response -161±0  equilibrium -27±0  random +709±0
+[Iteration 299]   actions: call=36% raise=28% fold=14% check=22%  (0s)
+  last-step weighted losses  adv: 1.780371  policy: 0.025246
+299/300 complete.
+Logs saved in experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/
+
+Model saved to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/
+Learning curve saved to experiments\tune\leduc_deepcfr_v1\extra_seeds\trial_15\seed_1045/fig.png

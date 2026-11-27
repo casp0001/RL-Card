@@ -1,0 +1,33 @@
+{
+ "ablation": "ppo_opponent_pool",
+ "study": "ppo_v2",
+ "trial": 35,
+ "seed": 1042,
+ "budget": 1000000,
+ "change": {
+  "opponent_pool": 20,
+  "pool_latest_frac": 0.5
+ },
+ "params": {
+  "lr": 0.0004622276610035371,
+  "update_every": 4096,
+  "num_epochs": 4,
+  "batch_size": 1024,
+  "clip_range": 0.18554120609176747,
+  "entropy_coef": 0.01690513363604953,
+  "opponent_update_every": 9321
+ },
+ "history": [
+  -2153.0,
+  -1032.5,
+  -816.0,
+  -615.0,
+  -537.0,
+  -500.0,
+  -601.0,
+  -476.0,
+  -500.0,
+  -474.0
+ ],
+ "hours": 0.5612146171596315
+}

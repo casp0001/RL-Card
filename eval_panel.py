@@ -11,6 +11,7 @@ kind of leak loses to somebody:
     tag      default EquityAgent                   the "plays reasonably" opponent
     lag      loose-aggressive EquityAgent          punishes over-folding to aggression
     honest   the old HonestAgent (not in the default panel)
+    chart, trapper, weaktight   panel B (panel_b.py, not in the default panel)
 
 Protocol:
   - duplicate deals: every deal is played twice with the seats swapped;
@@ -89,6 +90,11 @@ class FixedPolicyAgent(object):
         return self.step(state), {}
 
 
+def _panel_b(name):
+    import panel_b
+    return panel_b.make(name)
+
+
 def _honest():
     from honest_agent_limited import HonestAgent
     return HonestAgent(num_actions=4)
@@ -102,6 +108,10 @@ MEMBERS = {
     'tag': lambda: EquityAgent(),
     'lag': lambda: EquityAgent(**LAG_PARAMS),
     'honest': _honest,
+    # panel B (panel_b.py): held-out rule-based bots, never used for training or selection
+    'chart': lambda: _panel_b('chart'),
+    'trapper': lambda: _panel_b('trapper'),
+    'weaktight': lambda: _panel_b('weaktight'),
 }
 DEFAULT_MEMBERS = ('random', 'station', 'maniac', 'nit', 'tag', 'lag')
 SANITY_MEMBERS = {'random'}   # excluded from 'min' / 'mean'

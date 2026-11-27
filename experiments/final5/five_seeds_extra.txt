@@ -1,0 +1,123 @@
+=== playing statistics against the panel (percent; mean over the seeds)
+                        n  win rate         PFR       3-bet   fold flop  fold river fold behind       bluff        WTSD        W$SD
+dqn          maniac        5   -1157     55 ( 5)    40 ( 7)    23 ( 4)    16 ( 1)    52 (14)    23 ( 2)    39 ( 3)    66 ( 1)
+dqn          equity agents 5    -672     51 ( 3)    40 ( 7)    31 ( 3)    23 ( 3)    65 ( 7)    18 ( 4)    50 ( 2)    53 ( 2)
+             fold behind per bot: nit 67, tag 60, lag 67, maniac 52 | decisions per match 0 to 30
+             PFR sd over the seeds 3 points; maniac win-rate sd 100
+ppo          maniac        5    -169     42 (11)    29 ( 9)    29 ( 5)     3 ( 2)    42 (12)     5 ( 2)    56 ( 7)    65 ( 2)
+ppo          equity agents 5    -270     40 ( 9)    29 ( 9)    35 ( 7)     4 ( 2)    45 (13)    46 (12)    44 ( 4)    44 ( 3)
+             fold behind per bot: nit 31, tag 40, lag 64, maniac 42 | decisions per match 0 to 18
+             PFR sd over the seeds 9 points; maniac win-rate sd 222
+ppo_ext      maniac        3      -1     43 (10)    24 ( 7)    19 ( 8)     6 ( 1)    27 ( 8)    14 ( 1)    57 ( 9)    65 ( 3)
+ppo_ext      equity agents 3    -201     43 (11)    24 ( 7)    25 (10)    11 ( 2)    65 (10)    39 ( 8)    49 ( 3)    47 ( 4)
+             fold behind per bot: nit 56, tag 71, lag 67, maniac 27 | decisions per match 0 to 15
+             PFR sd over the seeds 11 points; maniac win-rate sd 165
+nfsp         maniac        5    +790     53 ( 6)    48 ( 7)     3 ( 1)     0 ( 0)     2 ( 2)    54 ( 7)    94 ( 1)    55 ( 1)
+nfsp         equity agents 5    -925     47 ( 4)    47 ( 7)     7 ( 1)     1 ( 0)    11 ( 4)    49 ( 4)    64 ( 3)    39 ( 1)
+             fold behind per bot: nit 11, tag 7, lag 14, maniac 2 | decisions per match 0 to 25
+             PFR sd over the seeds 4 points; maniac win-rate sd 74
+nfsp_ext     maniac        3    +751     40 ( 2)    33 ( 2)    12 ( 1)     1 ( 0)     8 ( 3)    40 ( 6)    75 ( 0)    55 ( 1)
+nfsp_ext     equity agents 3    -863     34 ( 3)    31 ( 2)    21 ( 2)     4 ( 0)    27 ( 7)    41 ( 4)    55 ( 2)    40 ( 0)
+             fold behind per bot: nit 31, tag 23, lag 25, maniac 8 | decisions per match 0 to 32
+             PFR sd over the seeds 3 points; maniac win-rate sd 116
+deepcfr      maniac        5    +531     23 ( 4)    13 ( 2)    15 ( 2)     1 ( 0)    19 ( 5)    13 ( 4)    71 ( 2)    58 ( 1)
+deepcfr      equity agents 5    -395     22 ( 4)    13 ( 2)    25 ( 1)     3 ( 0)    27 ( 4)    34 ( 1)    60 ( 2)    44 ( 1)
+             fold behind per bot: nit 29, tag 23, lag 31, maniac 19 | decisions per match 0 to 37
+             PFR sd over the seeds 4 points; maniac win-rate sd 67
+deepcfr_ext  maniac        3    +321     42 ( 2)    30 ( 1)    13 ( 1)     2 ( 0)    20 ( 2)    11 ( 0)    70 ( 1)    59 ( 2)
+deepcfr_ext  equity agents 3    -285     39 ( 2)    29 ( 1)    23 ( 1)     4 ( 1)    30 ( 5)    49 ( 1)    55 ( 1)    41 ( 1)
+             fold behind per bot: nit 33, tag 25, lag 32, maniac 20 | decisions per match 0 to 24
+             PFR sd over the seeds 2 points; maniac win-rate sd 47
+--- LaTeX rows, main table
+DQN & maniac & $-1157$ & 55 & 40 & 23 & 16 & 52 & 23 & 39 & 66 \\
+ & equity agents & $-672$ & 51 & 40 & 31 & 23 & 65 & 18 & 50 & 53 \\
+\addlinespace
+PPO & maniac & $-169$ & 42 & 29 & 29 & 3 & 42 & 5 & 56 & 65 \\
+ & equity agents & $-270$ & 40 & 29 & 35 & 4 & 45 & 46 & 44 & 44 \\
+\addlinespace
+PPO ext. & maniac & $-1$ & 43 & 24 & 19 & 6 & 27 & 14 & 57 & 65 \\
+ & equity agents & $-201$ & 43 & 24 & 25 & 11 & 65 & 39 & 49 & 47 \\
+\addlinespace
+NFSP & maniac & $+790$ & 53 & 48 & 3 & 0 & 2 & 54 & 94 & 55 \\
+ & equity agents & $-925$ & 47 & 47 & 7 & 1 & 11 & 49 & 64 & 39 \\
+\addlinespace
+NFSP ext. & maniac & $+751$ & 40 & 33 & 12 & 1 & 8 & 40 & 75 & 55 \\
+ & equity agents & $-863$ & 34 & 31 & 21 & 4 & 27 & 41 & 55 & 40 \\
+\addlinespace
+Deep CFR & maniac & $+531$ & 23 & 13 & 15 & 1 & 19 & 13 & 71 & 58 \\
+ & equity agents & $-395$ & 22 & 13 & 25 & 3 & 27 & 34 & 60 & 44 \\
+\addlinespace
+Deep CFR ext. & maniac & $+321$ & 42 & 30 & 13 & 2 & 20 & 11 & 70 & 59 \\
+ & equity agents & $-285$ & 39 & 29 & 23 & 4 & 30 & 49 & 55 & 41 \\
+--- LaTeX rows, appendix table
+DQN & maniac & $-1157$ & 55 & 40 & 23 & 16 & 52 & 11 & 23 & 1.0 & 39 & 66 \\
+ & equity agents & $-672$ & 51 & 40 & 31 & 23 & 65 & 10 & 18 & 3.3 & 50 & 53 \\
+\addlinespace
+PPO & maniac & $-169$ & 42 & 29 & 29 & 3 & 42 & 13 & 5 & 0.2 & 56 & 65 \\
+ & equity agents & $-270$ & 40 & 29 & 35 & 4 & 45 & 13 & 46 & 3.5 & 44 & 44 \\
+\addlinespace
+PPO ext. & maniac & $-1$ & 43 & 24 & 19 & 6 & 27 & 10 & 14 & 0.4 & 57 & 65 \\
+ & equity agents & $-201$ & 43 & 24 & 25 & 11 & 65 & 11 & 39 & 3.5 & 49 & 47 \\
+\addlinespace
+NFSP & maniac & $+790$ & 53 & 48 & 3 & 0 & 2 & 4 & 54 & 1.5 & 94 & 55 \\
+ & equity agents & $-925$ & 47 & 47 & 7 & 1 & 11 & 8 & 49 & 3.6 & 64 & 39 \\
+\addlinespace
+NFSP ext. & maniac & $+751$ & 40 & 33 & 12 & 1 & 8 & 5 & 40 & 1.3 & 75 & 55 \\
+ & equity agents & $-863$ & 34 & 31 & 21 & 4 & 27 & 7 & 41 & 4.1 & 55 & 40 \\
+\addlinespace
+Deep CFR & maniac & $+531$ & 23 & 13 & 15 & 1 & 19 & 11 & 13 & 0.6 & 71 & 58 \\
+ & equity agents & $-395$ & 22 & 13 & 25 & 3 & 27 & 16 & 34 & 2.3 & 60 & 44 \\
+\addlinespace
+Deep CFR ext. & maniac & $+321$ & 42 & 30 & 13 & 2 & 20 & 10 & 11 & 0.5 & 70 & 59 \\
+ & equity agents & $-285$ & 39 & 29 & 23 & 4 & 30 & 15 & 49 & 3.6 & 55 & 41 \\
+extremes over the variants:
+  PFR          maniac         dqn 55 ppo 42 ppo_ext 43 nfsp 53 nfsp_ext 40 deepcfr 23 deepcfr_ext 42
+  PFR          equity agents  dqn 51 ppo 40 ppo_ext 43 nfsp 47 nfsp_ext 34 deepcfr 22 deepcfr_ext 39
+  3-bet        maniac         dqn 40 ppo 29 ppo_ext 24 nfsp 48 nfsp_ext 33 deepcfr 13 deepcfr_ext 30
+  3-bet        equity agents  dqn 40 ppo 29 ppo_ext 24 nfsp 47 nfsp_ext 31 deepcfr 13 deepcfr_ext 29
+  fold flop    maniac         dqn 23 ppo 29 ppo_ext 19 nfsp 3 nfsp_ext 12 deepcfr 15 deepcfr_ext 13
+  fold flop    equity agents  dqn 31 ppo 35 ppo_ext 25 nfsp 7 nfsp_ext 21 deepcfr 25 deepcfr_ext 23
+  fold river   maniac         dqn 16 ppo 3 ppo_ext 6 nfsp 0 nfsp_ext 1 deepcfr 1 deepcfr_ext 2
+  fold river   equity agents  dqn 23 ppo 4 ppo_ext 11 nfsp 1 nfsp_ext 4 deepcfr 3 deepcfr_ext 4
+  fold behind  maniac         dqn 52 ppo 42 ppo_ext 27 nfsp 2 nfsp_ext 8 deepcfr 19 deepcfr_ext 20
+  fold behind  equity agents  dqn 65 ppo 45 ppo_ext 65 nfsp 11 nfsp_ext 27 deepcfr 27 deepcfr_ext 30
+  bluff        maniac         dqn 23 ppo 5 ppo_ext 14 nfsp 54 nfsp_ext 40 deepcfr 13 deepcfr_ext 11
+  bluff        equity agents  dqn 18 ppo 46 ppo_ext 39 nfsp 49 nfsp_ext 41 deepcfr 34 deepcfr_ext 49
+  WTSD         maniac         dqn 39 ppo 56 ppo_ext 57 nfsp 94 nfsp_ext 75 deepcfr 71 deepcfr_ext 70
+  WTSD         equity agents  dqn 50 ppo 44 ppo_ext 49 nfsp 64 nfsp_ext 55 deepcfr 60 deepcfr_ext 55
+  W$SD         maniac         dqn 66 ppo 65 ppo_ext 65 nfsp 55 nfsp_ext 55 deepcfr 58 deepcfr_ext 59
+  W$SD         equity agents  dqn 53 ppo 44 ppo_ext 47 nfsp 39 nfsp_ext 40 deepcfr 44 deepcfr_ext 41
+
+=== panel B and runner-ups: ['deepcfr_t0', 'deepcfr_t24', 'dqn_t0', 'dqn_t19', 'nfsp_t17', 'nfsp_t44', 'ppo_t0', 'ppo_t32']
+dqn          n=5  chart -209 (57)  trapper -492 (53)  weaktight +204 (42)  runners-up -128 (53)  worst rule bot per seed: ['trapper', 'trapper', 'trapper', 'trapper', 'trapper']
+ppo          n=5  chart +19 (53)  trapper -261 (31)  weaktight +381 (98)  runners-up +91 (81)  worst rule bot per seed: ['trapper', 'trapper', 'trapper', 'trapper', 'trapper']
+ppo_ext      n=3  chart +52 (69)  trapper -133 (20)  weaktight +368 (83)  runners-up +163 (52)  worst rule bot per seed: ['trapper', 'trapper', 'trapper']
+nfsp         n=5  chart -532 (48)  trapper -778 (42)  weaktight +201 (45)  runners-up -67 (17)  worst rule bot per seed: ['trapper', 'trapper', 'trapper', 'trapper', 'trapper']
+nfsp_ext     n=3  chart -515 (23)  trapper -778 (5)  weaktight +206 (24)  runners-up +46 (85)  worst rule bot per seed: ['trapper', 'trapper', 'trapper']
+deepcfr      n=5  chart -181 (23)  trapper -372 (33)  weaktight +103 (42)  runners-up +105 (20)  worst rule bot per seed: ['trapper', 'trapper', 'trapper', 'trapper', 'trapper']
+deepcfr_ext  n=3  chart -12 (25)  trapper -294 (33)  weaktight +269 (30)  runners-up +132 (15)  worst rule bot per seed: ['trapper', 'trapper', 'trapper']
+Spearman over 29 agents: trapper~panel min +0.85, trapper~-LBR +0.78, panel B min~panel min +0.85, runners-up~panel min +0.79, runners-up~-LBR +0.82, runners-up~trapper +0.66
+
+=== other strategies in Limit (panel min, panel mean, LBR)
+ppo          final agent     n=5  -316 (49)      -173 (68)      635 (156)
+             greedy          n=5  -189 (34)      -20 (39)       542 (153)   difference to the final agent (same seeds): panel min +127, LBR -93
+ppo_ext      final agent     n=3  -251 (48)      -80 (17)       542 (148)
+             greedy          n=3  -140 (66)      +78 (14)       552 (69)   difference to the final agent (same seeds): panel min +111, LBR +10
+nfsp         final agent     n=5  -1095 (49)     -374 (33)      1569 (67)
+             best_response   n=5  -753 (92)      -64 (55)       1238 (115)   difference to the final agent (same seeds): panel min +342, LBR -330
+nfsp_ext     final agent     n=3  -1036 (106)    -314 (33)      1267 (64)
+             best_response   n=3  -632 (4)       +300 (22)      1028 (124)   difference to the final agent (same seeds): panel min +404, LBR -240
+deepcfr      final agent     n=5  -428 (18)      -76 (24)       589 (36)
+             current0        n=5  -299 (55)      +42 (48)       628 (61)   difference to the final agent (same seeds): panel min +129, LBR +40
+             current1        n=5  -330 (68)      +26 (70)       655 (112)   difference to the final agent (same seeds): panel min +98, LBR +66
+deepcfr_ext  final agent     n=3  -306 (17)      -41 (8)        523 (19)
+             current0        n=3  -342 (70)      -62 (28)       727 (243)   difference to the final agent (same seeds): panel min -36, LBR +204
+             current1        n=3  -330 (81)      -15 (69)       597 (51)   difference to the final agent (same seeds): panel min -24, LBR +74
+Leduc, exact exploitability:
+  ppo      greedy         n=5 807 (312)
+  ppo      reference      n=5 691 (212)
+  nfsp     best_response  n=5 757 (121)
+  nfsp     reference      n=5 316 (41)
+  deepcfr  current0       n=5 929 (458)
+  deepcfr  current1       n=5 1034 (358)
+  deepcfr  reference      n=5 174 (10)

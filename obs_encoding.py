@@ -32,6 +32,14 @@ state['obs'] is the rich observation (use it for training; in 'limit-holdem'
 state['obs'] stays RLCard's). Agents trained on either encoding therefore play
 correctly in any limit-holdem env when they read their own key (agent_loading
 policies do).
+
+The 'rich_hs' encoding (155 values, the hand-strength ablation) is the rich
+observation followed by hand_strength.NUM_FEATURES values (see
+hand_strength.py). Computing them costs a few milliseconds per board, so they
+are NOT added to every state: only the env 'limit-holdem-rich-hs' (used for
+training) puts them into state['obs'] / state['obs_rich_hs'], and a policy of
+this encoding played in any other env builds them from state['obs_rich'] and
+the raw cards (observation() below, used by agent_loading).
 '''
 
 import os
@@ -46,8 +54,9 @@ from rlcard.envs.limitholdem import LimitholdemEnv
 from rlcard.games.limitholdem.game import LimitHoldemGame
 
 RICH_DIM = 153
+RICH_HS_DIM = 155       # RICH_DIM + hand_strength.NUM_FEATURES
 LEDUC_DIM = 36          # RLCard's leduc-holdem observation (leduc.py)
-ENV_IDS = {'rlcard': 'limit-holdem', 'rich': 'limit-holdem-rich'}
+ENV_IDS = {'rlcard': 'limit-holdem', 'rich': 'limit-holdem-rich', 'rich_hs': 'limit-holdem-rich-hs'}
 ENCODINGS = tuple(ENV_IDS)
 
 with open(os.path.join(rlcard.__path__[0], 'games/limitholdem/card2index.json')) as _f:
@@ -57,9 +66,11 @@ _STREET = {0: 0, 3: 1, 4: 2, 5: 3}
 
 
 def encoding_of_dim(dim):
-    ''' 'rich', 'rlcard' or 'leduc' from a network's input size. '''
+    ''' 'rich', 'rich_hs', 'rlcard' or 'leduc' from a network's input size. '''
     if dim == RICH_DIM:
         return 'rich'
+    if dim == RICH_HS_DIM:
+        return 'rich_hs'
     if dim == 72:
         return 'rlcard'
     if dim == LEDUC_DIM:
@@ -70,10 +81,21 @@ def encoding_of_dim(dim):
 def obs_key(encoding):
     ''' The state key that holds an encoding's observation in ANY limit-holdem
     env (both keys are always present, whatever state['obs'] is). Leduc
-    states have only RLCard's own 'obs'. '''
+    states have only RLCard's own 'obs'. For 'rich_hs' it is the key of the
+    rich part (153 values), which observation() completes. '''
     if encoding == 'leduc':
         return 'obs'
-    return 'obs_rich' if encoding == 'rich' else 'obs_rlcard'
+    return 'obs_rich' if encoding in ('rich', 'rich_hs') else 'obs_rlcard'
+
+
+def observation(encoding, state):
+    ''' The full observation of `encoding` in any limit-holdem (or Leduc) state. '''
+    if encoding != 'rich_hs':
+        return state[obs_key(encoding)]
+    if 'obs_rich_hs' in state:
+        return state['obs_rich_hs']
+    import hand_strength
+    return np.concatenate([state['obs_rich'], hand_strength.features_from_raw(state['raw_obs'])])
 
 
 def encode_rich(game, raw):
@@ -169,8 +191,29 @@ class LimitholdemRichEnv(LimitholdemEnv):
         return extracted
 
 
+class LimitholdemRichHsEnv(LimitholdemRichEnv):
+    ''' limit-holdem with the rich observation plus the hand-strength features
+    (hand_strength.py) as state['obs'] (also kept as state['obs_rich_hs']). '''
+
+    def __init__(self, config):
+        super().__init__(config)
+        self.name = 'limit-holdem-rich-hs'
+        self.state_shape = [[RICH_HS_DIM] for _ in range(self.num_players)]
+
+    def _extract_state(self, state):
+        import hand_strength
+        extracted = super()._extract_state(state)
+        extracted['obs_rich_hs'] = np.concatenate([extracted['obs_rich'], hand_strength.features_from_raw(state)])
+        extracted['obs'] = extracted['obs_rich_hs']
+        return extracted
+
+
 try:
     from rlcard.envs.registration import register
     register(env_id='limit-holdem-rich', entry_point='obs_encoding:LimitholdemRichEnv')
 except ValueError:
     pass   # already registered
+try:
+    register(env_id='limit-holdem-rich-hs', entry_point='obs_encoding:LimitholdemRichHsEnv')
+except ValueError:
+    pass

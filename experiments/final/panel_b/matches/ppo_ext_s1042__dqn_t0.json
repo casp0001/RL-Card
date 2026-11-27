@@ -1,0 +1,12 @@
+{
+ "agent": "ppo_ext_s1042",
+ "algo": "ppo_ext",
+ "seed": 1042,
+ "opponent": "dqn_t0",
+ "group": "learned",
+ "mean": 464.125,
+ "se": 54.49467361048652,
+ "deals": 2000,
+ "seconds": 6.405440330505371,
+ "eval_seed": 60000000
+}

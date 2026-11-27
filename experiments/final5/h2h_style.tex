@@ -1,0 +1,49 @@
+% Playing style in each matchup (row algorithm)
+\begin{tabular}{lrrrrrr}
+\toprule
+algorithm & opponent & fold facing bet & raise when legal & VPIP & PFR & AF post-flop \\
+\midrule
+dqn & ppo & 17\% & 38\% & 77\% & 50\% & 1.82 \\
+dqn & ppo\_ext & 16\% & 38\% & 79\% & 49\% & 1.93 \\
+dqn & nfsp & 14\% & 39\% & 75\% & 49\% & 1.54 \\
+dqn & nfsp\_ext & 15\% & 38\% & 74\% & 50\% & 1.63 \\
+dqn & deepcfr & 16\% & 37\% & 70\% & 46\% & 1.97 \\
+dqn & deepcfr\_ext & 16\% & 38\% & 74\% & 47\% & 1.56 \\
+ppo & dqn & 17\% & 49\% & 74\% & 44\% & 2.39 \\
+ppo & ppo\_ext & 18\% & 45\% & 70\% & 40\% & 1.63 \\
+ppo & nfsp & 16\% & 42\% & 69\% & 42\% & 1.13 \\
+ppo & nfsp\_ext & 17\% & 44\% & 70\% & 47\% & 1.27 \\
+ppo & deepcfr & 17\% & 48\% & 65\% & 41\% & 2.06 \\
+ppo & deepcfr\_ext & 18\% & 41\% & 67\% & 40\% & 1.15 \\
+ppo\_ext & dqn & 16\% & 46\% & 73\% & 46\% & 2.55 \\
+ppo\_ext & ppo & 18\% & 44\% & 69\% & 45\% & 1.76 \\
+ppo\_ext & nfsp & 16\% & 41\% & 67\% & 45\% & 1.28 \\
+ppo\_ext & nfsp\_ext & 17\% & 43\% & 68\% & 49\% & 1.37 \\
+ppo\_ext & deepcfr & 18\% & 46\% & 63\% & 44\% & 1.96 \\
+ppo\_ext & deepcfr\_ext & 17\% & 42\% & 66\% & 42\% & 1.29 \\
+nfsp & dqn & 10\% & 55\% & 71\% & 47\% & 3.30 \\
+nfsp & ppo & 12\% & 51\% & 67\% & 45\% & 2.54 \\
+nfsp & ppo\_ext & 12\% & 52\% & 67\% & 44\% & 2.61 \\
+nfsp & nfsp\_ext & 8\% & 54\% & 66\% & 44\% & 2.10 \\
+nfsp & deepcfr & 10\% & 51\% & 61\% & 40\% & 2.66 \\
+nfsp & deepcfr\_ext & 10\% & 52\% & 64\% & 41\% & 2.27 \\
+nfsp\_ext & dqn & 8\% & 49\% & 77\% & 34\% & 3.48 \\
+nfsp\_ext & ppo & 13\% & 45\% & 73\% & 33\% & 2.70 \\
+nfsp\_ext & ppo\_ext & 12\% & 46\% & 74\% & 32\% & 2.81 \\
+nfsp\_ext & nfsp & 8\% & 49\% & 71\% & 32\% & 2.16 \\
+nfsp\_ext & deepcfr & 10\% & 46\% & 66\% & 29\% & 2.95 \\
+nfsp\_ext & deepcfr\_ext & 11\% & 46\% & 70\% & 30\% & 2.36 \\
+deepcfr & dqn & 18\% & 38\% & 64\% & 25\% & 2.06 \\
+deepcfr & ppo & 21\% & 33\% & 60\% & 24\% & 1.13 \\
+deepcfr & ppo\_ext & 20\% & 34\% & 61\% & 23\% & 1.27 \\
+deepcfr & nfsp & 17\% & 35\% & 58\% & 24\% & 1.11 \\
+deepcfr & nfsp\_ext & 17\% & 34\% & 57\% & 27\% & 1.07 \\
+deepcfr & deepcfr\_ext & 19\% & 31\% & 58\% & 22\% & 0.93 \\
+deepcfr\_ext & dqn & 18\% & 51\% & 66\% & 40\% & 2.70 \\
+deepcfr\_ext & ppo & 21\% & 49\% & 62\% & 39\% & 2.34 \\
+deepcfr\_ext & ppo\_ext & 20\% & 49\% & 62\% & 38\% & 2.11 \\
+deepcfr\_ext & nfsp & 16\% & 45\% & 60\% & 38\% & 1.35 \\
+deepcfr\_ext & nfsp\_ext & 17\% & 45\% & 60\% & 40\% & 1.40 \\
+deepcfr\_ext & deepcfr & 19\% & 49\% & 57\% & 37\% & 2.43 \\
+\bottomrule
+\end{tabular}

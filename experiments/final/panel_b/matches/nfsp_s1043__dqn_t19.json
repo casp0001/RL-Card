@@ -1,0 +1,12 @@
+{
+ "agent": "nfsp_s1043",
+ "algo": "nfsp",
+ "seed": 1043,
+ "opponent": "dqn_t19",
+ "group": "learned",
+ "mean": -48.375,
+ "se": 94.78112832115059,
+ "deals": 2000,
+ "seconds": 11.004026889801025,
+ "eval_seed": 60000000
+}

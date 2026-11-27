@@ -1,0 +1,12 @@
+{
+ "agent": "ppo_s1046",
+ "algo": "ppo",
+ "seed": 1046,
+ "opponent": "chart",
+ "group": "rule",
+ "mean": 34.25,
+ "se": 30.62271114038594,
+ "deals": 5000,
+ "seconds": 25.959105730056763,
+ "eval_seed": 60000000
+}

@@ -1,0 +1,4 @@
+measure,SD between algorithms,SD between configurations,SD between seeds,"between configurations, per algorithm","between seeds, per algorithm"
+exploitability,461,114,173,DQN 76 PPO 213 NFSP 33 Deep CFR 6,DQN 235 PPO 252 NFSP 23 Deep CFR 14
+h2h vs other algorithms,57,34,40,DQN 49 PPO 40 NFSP 24 Deep CFR 9,DQN 53 PPO 57 NFSP 13 Deep CFR 3
+vs CFR+,45,37,53,DQN 22 PPO 66 NFSP 25 Deep CFR 2,DQN 58 PPO 87 NFSP 12 Deep CFR 2

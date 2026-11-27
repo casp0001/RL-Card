@@ -1,0 +1,77 @@
+
+----------------------------------------
+  episode      |  199999
+  reward       |  -1895.5
+----------------------------------------
+[Episode 199999] avg policy: panel min -1895.5  mean -992.5 mbb/h  |  random +2296±107  station -30±48  maniac -652±195  nit -758±130  tag -1627±163  lag -1896±175
+[Episode 199999] avg policy:   actions: call=22% raise=64% fold=1% check=14%  (34s)
+
+----------------------------------------
+  episode      |  399999
+  reward       |  -1764.5
+----------------------------------------
+[Episode 399999] avg policy: panel min -1764.5  mean -938.7 mbb/h  |  random +2214±109  station +5±62  maniac -600±231  nit -810±125  tag -1524±159  lag -1764±167
+[Episode 399999] avg policy:   actions: call=22% raise=64% fold=1% check=12%  (18s)
+
+----------------------------------------
+  episode      |  599999
+  reward       |  -1417.0
+----------------------------------------
+[Episode 599999] avg policy: panel min -1417.0  mean -632.6 mbb/h  |  random +1955±106  station +22±67  maniac +160±273  nit -706±116  tag -1224±150  lag -1417±167
+[Episode 599999] avg policy:   actions: call=22% raise=57% fold=4% check=16%  (16s)
+
+----------------------------------------
+  episode      |  799999
+  reward       |  -1163.5
+----------------------------------------
+[Episode 799999] avg policy: panel min -1163.5  mean -407.5 mbb/h  |  random +1828±104  station +181±70  maniac +615±284  nit -577±110  tag -1093±146  lag -1164±165
+[Episode 799999] avg policy:   actions: call=22% raise=57% fold=5% check=15%  (13s)
+
+----------------------------------------
+  episode      |  999999
+  reward       |  -999.5
+----------------------------------------
+[Episode 999999] avg policy: panel min -999.5  mean -318.3 mbb/h  |  random +1678±98  station +141±71  maniac +820±283  nit -612±104  tag -941±142  lag -1000±157
+[Episode 999999] avg policy:   actions: call=24% raise=53% fold=6% check=18%  (13s)
+
+Checkpoint saved at episode 1000000 to experiments\tune\nfsp_v3\extra_seeds\trial_33\seed_1045/checkpoints\episode_1000000
+
+----------------------------------------
+  episode      |  1199999
+  reward       |  -1093.0
+----------------------------------------
+[Episode 1199999] avg policy: panel min -1093.0  mean -346.8 mbb/h  |  random +1516±97  station +178±76  maniac +858±286  nit -616±101  tag -1060±141  lag -1093±154
+[Episode 1199999] avg policy:   actions: call=24% raise=50% fold=7% check=19%  (14s)
+
+----------------------------------------
+  episode      |  1399999
+  reward       |  -1221.5
+----------------------------------------
+[Episode 1399999] avg policy: panel min -1221.5  mean -416.3 mbb/h  |  random +1622±103  station +112±76  maniac +695±300  nit -646±107  tag -1021±143  lag -1222±165
+[Episode 1399999] avg policy:   actions: call=24% raise=53% fold=7% check=17%  (12s)
+
+----------------------------------------
+  episode      |  1599999
+  reward       |  -1062.0
+----------------------------------------
+[Episode 1599999] avg policy: panel min -1062.0  mean -410.4 mbb/h  |  random +1533±98  station +10±77  maniac +650±291  nit -664±98  tag -986±138  lag -1062±157
+[Episode 1599999] avg policy:   actions: call=25% raise=50% fold=7% check=19%  (12s)
+
+----------------------------------------
+  episode      |  1799999
+  reward       |  -1046.0
+----------------------------------------
+[Episode 1799999] avg policy: panel min -1046.0  mean -408.0 mbb/h  |  random +1537±100  station +208±79  maniac +544±286  nit -722±103  tag -1024±139  lag -1046±154
+[Episode 1799999] avg policy:   actions: call=25% raise=50% fold=7% check=17%  (12s)
+
+----------------------------------------
+  episode      |  1999999
+  reward       |  -1002.5
+----------------------------------------
+[Episode 1999999] avg policy: panel min -1002.5  mean -374.3 mbb/h  |  random +1448±90  station +231±76  maniac +492±289  nit -671±99  tag -921±132  lag -1002±153
+[Episode 1999999] avg policy:   actions: call=26% raise=48% fold=7% check=19%  (13s)
+
+Logs saved in experiments\tune\nfsp_v3\extra_seeds\trial_33\seed_1045/
+
+Model saved to experiments\tune\nfsp_v3\extra_seeds\trial_33\seed_1045/
+Learning curve saved to experiments\tune\nfsp_v3\extra_seeds\trial_33\seed_1045/fig.png

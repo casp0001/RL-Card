@@ -1,0 +1,185 @@
+
+----------------------------------------
+  episode      |  49999
+  reward       |  -1266.6666666666665
+----------------------------------------
+
+[Episode 49999] panel min -1266.7  mean -374.2 mbb/h  |  best_response -1267±0  equilibrium -374±0  random +1334±0
+
+[Episode 49999]   actions: call=15% raise=63% fold=3% check=19%  (25s)
+
+----------------------------------------
+  episode      |  99999
+  reward       |  -566.6666666666666
+----------------------------------------
+
+[Episode 99999] panel min -566.7  mean -252.7 mbb/h  |  best_response -567±0  equilibrium -253±0  random +1174±0
+
+[Episode 99999]   actions: call=26% raise=45% fold=8% check=21%  (0s)
+
+----------------------------------------
+  episode      |  149999
+  reward       |  -483.33333333333337
+----------------------------------------
+
+[Episode 149999] panel min -483.3  mean -194.3 mbb/h  |  best_response -483±0  equilibrium -194±0  random +1095±0
+
+[Episode 149999]   actions: call=27% raise=41% fold=8% check=24%  (0s)
+
+----------------------------------------
+  episode      |  199999
+  reward       |  -1400.0000000000002
+----------------------------------------
+
+[Episode 199999] panel min -1400.0  mean -184.0 mbb/h  |  best_response -1400±0  equilibrium -184±0  random +998±0
+
+[Episode 199999]   actions: call=19% raise=42% fold=10% check=30%  (0s)
+
+----------------------------------------
+  episode      |  249999
+  reward       |  -766.6666666666667
+----------------------------------------
+
+[Episode 249999] panel min -766.7  mean -261.0 mbb/h  |  best_response -767±0  equilibrium -261±0  random +1202±0
+
+[Episode 249999]   actions: call=25% raise=46% fold=7% check=22%  (0s)
+
+----------------------------------------
+  episode      |  299999
+  reward       |  -1150.0
+----------------------------------------
+
+[Episode 299999] panel min -1150.0  mean -209.5 mbb/h  |  best_response -1150±0  equilibrium -210±0  random +1128±0
+
+[Episode 299999]   actions: call=18% raise=41% fold=8% check=34%  (0s)
+
+----------------------------------------
+  episode      |  349999
+  reward       |  -1416.666666666667
+----------------------------------------
+
+[Episode 349999] panel min -1416.7  mean -156.1 mbb/h  |  best_response -1417±0  equilibrium -156±0  random +1073±0
+
+[Episode 349999]   actions: call=17% raise=45% fold=11% check=27%  (0s)
+
+----------------------------------------
+  episode      |  399999
+  reward       |  -1533.3333333333335
+----------------------------------------
+
+[Episode 399999] panel min -1533.3  mean -132.7 mbb/h  |  best_response -1533±0  equilibrium -133±0  random +1080±0
+
+[Episode 399999]   actions: call=18% raise=51% fold=8% check=23%  (0s)
+
+----------------------------------------
+  episode      |  449999
+  reward       |  -583.3333333333334
+----------------------------------------
+
+[Episode 449999] panel min -583.3  mean -202.5 mbb/h  |  best_response -583±0  equilibrium -202±0  random +1167±0
+
+[Episode 449999]   actions: call=21% raise=43% fold=7% check=29%  (0s)
+
+----------------------------------------
+  episode      |  499999
+  reward       |  -1016.6666666666666
+----------------------------------------
+
+[Episode 499999] panel min -1016.7  mean -188.3 mbb/h  |  best_response -1017±0  equilibrium -188±0  random +1150±0
+
+[Episode 499999]   actions: call=16% raise=43% fold=9% check=32%  (0s)
+
+----------------------------------------
+  episode      |  549999
+  reward       |  -1066.666666666667
+----------------------------------------
+
+[Episode 549999] panel min -1066.7  mean -131.6 mbb/h  |  best_response -1067±0  equilibrium -132±0  random +970±0
+
+[Episode 549999]   actions: call=36% raise=29% fold=10% check=25%  (0s)
+
+----------------------------------------
+  episode      |  599999
+  reward       |  -650.0
+----------------------------------------
+
+[Episode 599999] panel min -650.0  mean -85.5 mbb/h  |  best_response -650±0  equilibrium -86±0  random +1076±0
+
+[Episode 599999]   actions: call=32% raise=34% fold=7% check=27%  (0s)
+
+----------------------------------------
+  episode      |  649999
+  reward       |  -1283.3333333333335
+----------------------------------------
+
+[Episode 649999] panel min -1283.3  mean -169.0 mbb/h  |  best_response -1283±0  equilibrium -169±0  random +1076±0
+
+[Episode 649999]   actions: call=30% raise=42% fold=7% check=21%  (0s)
+
+----------------------------------------
+  episode      |  699999
+  reward       |  -1400.0000000000002
+----------------------------------------
+
+[Episode 699999] panel min -1400.0  mean -164.3 mbb/h  |  best_response -1400±0  equilibrium -164±0  random +1093±0
+
+[Episode 699999]   actions: call=30% raise=43% fold=8% check=19%  (0s)
+
+----------------------------------------
+  episode      |  749999
+  reward       |  -816.6666666666666
+----------------------------------------
+
+[Episode 749999] panel min -816.7  mean -129.8 mbb/h  |  best_response -817±0  equilibrium -130±0  random +1113±0
+
+[Episode 749999]   actions: call=32% raise=41% fold=7% check=20%  (0s)
+
+----------------------------------------
+  episode      |  799999
+  reward       |  -1300.0000000000002
+----------------------------------------
+
+[Episode 799999] panel min -1300.0  mean -99.8 mbb/h  |  best_response -1300±0  equilibrium -100±0  random +992±0
+
+[Episode 799999]   actions: call=42% raise=28% fold=4% check=26%  (0s)
+
+----------------------------------------
+  episode      |  849999
+  reward       |  -1583.3333333333335
+----------------------------------------
+
+[Episode 849999] panel min -1583.3  mean -232.9 mbb/h  |  best_response -1583±0  equilibrium -233±0  random +1180±0
+
+[Episode 849999]   actions: call=27% raise=43% fold=4% check=25%  (0s)
+
+----------------------------------------
+  episode      |  899999
+  reward       |  -1200.0000000000002
+----------------------------------------
+
+[Episode 899999] panel min -1200.0  mean -321.2 mbb/h  |  best_response -1200±0  equilibrium -321±0  random +1147±0
+
+[Episode 899999]   actions: call=21% raise=52% fold=5% check=22%  (0s)
+
+----------------------------------------
+  episode      |  949999
+  reward       |  -1666.666666666667
+----------------------------------------
+
+[Episode 949999] panel min -1666.7  mean -146.8 mbb/h  |  best_response -1667±0  equilibrium -147±0  random +1032±0
+
+[Episode 949999]   actions: call=31% raise=36% fold=8% check=25%  (0s)
+
+----------------------------------------
+  episode      |  999999
+  reward       |  -566.6666666666666
+----------------------------------------
+
+[Episode 999999] panel min -566.7  mean -192.9 mbb/h  |  best_response -567±0  equilibrium -193±0  random +1181±0
+
+[Episode 999999]   actions: call=20% raise=43% fold=7% check=30%  (0s)
+
+Logs saved in experiments\tune\leduc_dqn_v1\extra_seeds\trial_22\seed_1045/
+
+Model saved to experiments\tune\leduc_dqn_v1\extra_seeds\trial_22\seed_1045/
+Learning curve saved to experiments\tune\leduc_dqn_v1\extra_seeds\trial_22\seed_1045/fig.png

@@ -1,0 +1,3 @@
+arm,score,training hours
+A: original (newest snapshot only),-285 (sd 39),
+C: retrained,-434 (sd 130),0.5 (sd 0.0)

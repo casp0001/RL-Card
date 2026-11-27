@@ -1,0 +1,13 @@
+algorithm,configurations,h2h,first wins (agent pairs)
+DQN,t7 vs t0,-18 +/- 255,6/9
+DQN,t7 vs t19,-15 +/- 49,4/9
+DQN,t0 vs t19,-159 +/- 348,3/9
+PPO,t35 vs t0,+181 +/- 90,8/9
+PPO,t35 vs t32,+91 +/- 58,7/9
+PPO,t0 vs t32,-175 +/- 175,3/9
+NFSP,t33 vs t17,+17 +/- 48,5/9
+NFSP,t33 vs t44,+31 +/- 58,7/9
+NFSP,t17 vs t44,+22 +/- 63,6/9
+Deep CFR,t27 vs t0,-91 +/- 31,0/9
+Deep CFR,t27 vs t24,-31 +/- 35,2/9
+Deep CFR,t0 vs t24,+73 +/- 24,9/9

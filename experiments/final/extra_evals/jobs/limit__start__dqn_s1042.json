@@ -1,0 +1,34 @@
+{
+ "panel": {
+  "min": -727.3,
+  "mean": -447.75,
+  "members": {
+   "random": 1190.75,
+   "station": 77.0,
+   "maniac": -641.6,
+   "nit": -326.9,
+   "tag": -619.95,
+   "lag": -727.3
+  },
+  "actions": {
+   "call": 0.3557988045838416,
+   "raise": 0.24343062771123494,
+   "fold": 0.07935057533523934,
+   "check": 0.3214199923696841
+  }
+ },
+ "lbr": {
+  "mean": 1044.9,
+  "se": 36.15056252168321
+ },
+ "spec": {
+  "game": "limit",
+  "variant": "start",
+  "kind": "dqn",
+  "algo": "dqn",
+  "agent": "dqn_start_s1042",
+  "seed": 1042,
+  "ckpt": "experiments\\tune\\dqn_v1\\finalists\\trial_0\\seed_1042"
+ },
+ "seconds": 578.4158606529236
+}

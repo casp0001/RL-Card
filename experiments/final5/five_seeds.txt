@@ -1,0 +1,163 @@
+=== LEDUC (exact, mbb/h)
+dqn      n=5 expl 967 (248)  vs cfr -147 (68)  vs random +1093 (104)  h2h vs others +8 (sd over seeds 78)
+         seeds: 1042: 1033, 1043: 933, 1044: 1067, 1045: 567, 1046: 1233 | three original seeds: 1011 (69)
+ppo      n=5 expl 691 (212)  vs cfr -155 (64)  vs random +815 (57)  h2h vs others -94 (sd over seeds 49)
+         seeds: 1042: 722, 1043: 1024, 1044: 694, 1045: 483, 1046: 533 | three original seeds: 813 (183)
+nfsp     n=5 expl 316 (41)  vs cfr -144 (13)  vs random +936 (16)  h2h vs others -17 (sd over seeds 6)
+         seeds: 1042: 311, 1043: 301, 1044: 332, 1045: 374, 1046: 263 | three original seeds: 315 (16)
+deepcfr  n=5 expl 174 (10)  vs cfr -27 (2)  vs random +711 (6)  h2h vs others +103 (sd over seeds 3)
+         seeds: 1042: 186, 1043: 172, 1044: 166, 1045: 161, 1046: 182 | three original seeds: 175 (10)
+h2h, row against column: mean (sd over the pairs of seeds), wins of the row
+  dqn      ppo: +66 (186) 15/25 | nfsp: +66 (31) 25/25 | deepcfr: -108 (47) 0/25
+  ppo      dqn: -66 (186) 10/25 | nfsp: -80 (39) 0/25 | deepcfr: -135 (60) 0/25
+  nfsp     dqn: -66 (31) 0/25 | ppo: +80 (39) 25/25 | deepcfr: -66 (6) 0/25
+  deepcfr  dqn: +108 (47) 25/25 | ppo: +135 (60) 25/25 | nfsp: +66 (6) 25/25
+dqn seeds against ppo seeds (rows dqn):
+   dqn_s1042  -113  +230  -266  -107  -132
+   dqn_s1043  +193  +136   +38  +105  +177
+   dqn_s1044  +388  +343  +368  +263  +334
+   dqn_s1045  +142  -109  -114   +61   +78
+   dqn_s1046    +2   -49  -122   -74  -108
+
+--- Leduc: H1 (permutation tests over the seeds, two-sided)
+  (a) deepcfr  < ppo     :     174 vs     691  diff    -518  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +135, wins 25/25
+  (a) deepcfr  < dqn     :     174 vs     967  diff    -793  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +108, wins 25/25
+  (a) nfsp     < ppo     :     316 vs     691  diff    -375  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +80, wins 25/25
+  (a) nfsp     < dqn     :     316 vs     967  diff    -650  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first -66, wins 0/25
+  (b) deepcfr  < nfsp    :     174 vs     316  diff    -143  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +66, wins 25/25
+  (c) ppo      < dqn     :     691 vs     967  diff    -275  p=0.103  holm=0.103  pairs of agents with the expected order 21/25 | h2h of the first -66, wins 10/25
+--- Leduc: H2
+  pairs in which the less exploitable agent wins: 110/150 = 73 %
+    dqn          ppo          10/25
+    dqn          nfsp         0/25
+    deepcfr      dqn          25/25
+    nfsp         ppo          25/25
+    deepcfr      ppo          25/25
+    deepcfr      nfsp         25/25
+  Spearman(mean h2h, -measure) over 20 agents: +0.53
+  order by the measure: deepcfr < nfsp < ppo < dqn | order by h2h: deepcfr > dqn > nfsp > ppo
+  mean h2h against the other algorithms: {'dqn': 8, 'ppo': -94, 'nfsp': -17, 'deepcfr': 103}
+
+=== LIMIT HOLD'EM (mbb/h)
+variant        n  panel min      random   station    maniac       nit       tag       lag   LBR          panel mean
+dqn           5  -1157 (100)      +1338      +218     -1157      -385      -741      -890   1357 (57)    -591 (33)
+              sd of the members: random 79  station 23  maniac 100  nit 51  tag 56  lag 34
+              seeds: 1042: min -997 lbr 1361, 1043: min -1183 lbr 1348, 1044: min -1227 lbr 1367, 1045: min -1132 lbr 1274, 1046: min -1247 lbr 1434
+              worst member per seed: ['maniac', 'maniac', 'maniac', 'maniac', 'maniac']
+ppo           5  -316 (49)        +1076      +116      -169      -199      -301      -311   635 (156)    -173 (68)
+              sd of the members: random 137  station 59  maniac 222  nit 47  tag 44  lag 53
+              seeds: 1043: min -365 lbr 822, 1042: min -366 lbr 738, 1044: min -300 lbr 616, 1045: min -251 lbr 589, 1046: min -299 lbr 413
+              worst member per seed: ['lag', 'lag', 'lag', 'tag', 'tag']
+ppo_ext       3  -251 (48)        +1172      +205        -1      -179      -251      -172   542 (148)    -80 (17)
+              sd of the members: random 141  station 40  maniac 165  nit 49  tag 48  lag 29
+              seeds: 1042: min -230 lbr 567, 1043: min -218 lbr 676, 1044: min -306 lbr 382
+              worst member per seed: ['tag', 'tag', 'tag']
+nfsp          5  -1095 (49)       +1517      +116      +790      -656     -1025     -1095   1569 (67)    -374 (33)
+              sd of the members: random 70  station 23  maniac 74  nit 42  tag 33  lag 49
+              seeds: 1042: min -1075 lbr 1467, 1043: min -1122 lbr 1653, 1044: min -1165 lbr 1582, 1045: min -1075 lbr 1563, 1046: min -1039 lbr 1578
+              worst member per seed: ['lag', 'lag', 'lag', 'lag', 'lag']
+nfsp_ext      3  -1036 (106)      +1531      +271      +751      -591      -963     -1036   1267 (64)    -314 (33)
+              sd of the members: random 21  station 30  maniac 116  nit 20  tag 53  lag 106
+              seeds: 1042: min -990 lbr 1194, 1043: min -960 lbr 1298, 1044: min -1157 lbr 1310
+              worst member per seed: ['lag', 'lag', 'lag']
+deepcfr       5  -428 (18)        +1010      +275      +531      -344      -419      -423   589 (36)     -76 (24)
+              sd of the members: random 62  station 23  maniac 67  nit 18  tag 19  lag 17
+              seeds: 1042: min -397 lbr 630, 1044: min -434 lbr 578, 1043: min -437 lbr 557, 1045: min -436 lbr 554, 1046: min -436 lbr 624
+              worst member per seed: ['lag', 'tag', 'lag', 'tag', 'lag']
+deepcfr_ext   3  -306 (17)        +1185      +332      +321      -261      -306      -290   523 (19)     -41 (8)
+              sd of the members: random 37  station 18  maniac 47  nit 7  tag 17  lag 23
+              seeds: 1042: min -310 lbr 509, 1043: min -287 lbr 515, 1044: min -320 lbr 545
+              worst member per seed: ['tag', 'tag', 'tag']
+extended - standard ppo: panel min +65, LBR -94; against the three original seeds: panel min +92, LBR -184
+extended - standard nfsp: panel min +59, LBR -301; against the three original seeds: panel min +85, LBR -300
+extended - standard deepcfr: panel min +122, LBR -66; against the three original seeds: panel min +117, LBR -65
+permutation tests of the panel min (standard runs):
+  dqn vs ppo: -1157 vs -316  p=0.008
+  dqn vs nfsp: -1157 vs -1095  p=0.246
+  dqn vs deepcfr: -1157 vs -428  p=0.008
+  ppo vs nfsp: -316 vs -1095  p=0.008
+  ppo vs deepcfr: -316 vs -428  p=0.008
+  nfsp vs deepcfr: -1095 vs -428  p=0.008
+extended against its standard version (permutation tests): 
+  ppo: LBR p=0.464, panel min p=0.125
+  nfsp: LBR p=0.018, panel min p=0.304
+  deepcfr: LBR p=0.036, panel min p=0.018
+
+--- Limit, standard runs, LBR: H1 (permutation tests over the seeds, two-sided)
+  (a) deepcfr  < ppo     :     589 vs     635  diff     -47  p=0.516  holm=0.516  pairs of agents with the expected order 16/25 | h2h of the first -105, wins 3/25
+  (a) deepcfr  < dqn     :     589 vs    1357  diff    -768  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +192, wins 25/25
+  (a) nfsp     < ppo     :    1569 vs     635  diff    +933  p=0.008  holm=0.048  pairs of agents with the expected order 0/25 | h2h of the first -72, wins 10/25
+  (a) nfsp     < dqn     :    1569 vs    1357  diff    +212  p=0.008  holm=0.048  pairs of agents with the expected order 0/25 | h2h of the first +172, wins 25/25
+  (b) deepcfr  < nfsp    :     589 vs    1569  diff    -980  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +181, wins 25/25
+  (c) ppo      < dqn     :     635 vs    1357  diff    -721  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +174, wins 23/25
+--- Limit, standard runs, LBR: H2
+  pairs in which the less exploitable agent wins: 100/150 = 67 %
+    dqn          ppo          23/25
+    dqn          nfsp         0/25
+    deepcfr      dqn          25/25
+    nfsp         ppo          15/25
+    deepcfr      ppo          12/25
+    deepcfr      nfsp         25/25
+  Spearman(mean h2h, -measure) over 20 agents: +0.69
+  order by the measure: deepcfr < ppo < dqn < nfsp | order by h2h: ppo > deepcfr > nfsp > dqn
+  mean h2h against the other algorithms: {'dqn': -180, 'ppo': 117, 'nfsp': -27, 'deepcfr': 89}
+
+--- Limit, all seven variants, LBR: H1 (permutation tests over the seeds, two-sided)
+  (a) deepcfr  < ppo     :     589 vs     635  diff     -47  p=0.516  holm=0.516  pairs of agents with the expected order 16/25 | h2h of the first -105, wins 3/25
+  (a) deepcfr  < dqn     :     589 vs    1357  diff    -768  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +192, wins 25/25
+  (a) nfsp     < ppo     :    1569 vs     635  diff    +933  p=0.008  holm=0.048  pairs of agents with the expected order 0/25 | h2h of the first -72, wins 10/25
+  (a) nfsp     < dqn     :    1569 vs    1357  diff    +212  p=0.008  holm=0.048  pairs of agents with the expected order 0/25 | h2h of the first +172, wins 25/25
+  (b) deepcfr  < nfsp    :     589 vs    1569  diff    -980  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +181, wins 25/25
+  (c) ppo      < dqn     :     635 vs    1357  diff    -721  p=0.008  holm=0.048  pairs of agents with the expected order 25/25 | h2h of the first +174, wins 23/25
+--- Limit, all seven variants, LBR: H2
+  pairs in which the less exploitable agent wins: 280/357 = 78 %
+    dqn          ppo          23/25
+    dqn          ppo_ext      15/15
+    dqn          nfsp         0/25
+    dqn          nfsp_ext     13/15
+    deepcfr      dqn          25/25
+    deepcfr_ext  dqn          15/15
+    ppo          ppo_ext      11/15
+    nfsp         ppo          15/25
+    nfsp_ext     ppo          11/15
+    deepcfr      ppo          12/25
+    deepcfr_ext  ppo          12/15
+    nfsp         ppo_ext      15/15
+    nfsp_ext     ppo_ext      9/9
+    deepcfr      ppo_ext      8/15
+    deepcfr_ext  ppo_ext      3/9
+    nfsp         nfsp_ext     15/15
+    deepcfr      nfsp         25/25
+    deepcfr_ext  nfsp         15/15
+    deepcfr      nfsp_ext     14/15
+    deepcfr_ext  nfsp_ext     9/9
+    deepcfr      deepcfr_ext  15/15
+  Spearman(mean h2h, -measure) over 29 agents: +0.81
+  order by the measure: deepcfr_ext < ppo_ext < deepcfr < ppo < nfsp_ext < dqn < nfsp | order by h2h: ppo_ext > deepcfr_ext > ppo > deepcfr > nfsp_ext > nfsp > dqn
+  mean h2h against the other algorithms: {'dqn': -214, 'ppo': 64, 'ppo_ext': 191, 'nfsp': -88, 'nfsp_ext': 13, 'deepcfr': 32, 'deepcfr_ext': 113}
+
+Spearman over 29 agents: h2h~panel min +0.84, h2h~-LBR +0.81, panel min~-LBR +0.78
+Spearman over the 20 standard agents (h2h among the standard agents): h2h~panel min +0.80, h2h~-LBR +0.69
+cycles among triples of agents of three variants: 61/2417 = 2.5 %
+pairs of variants: mean, pairs of seeds won by the first
+  dqn          ppo            -174  2/25
+  dqn          ppo_ext        -286  0/15
+  dqn          nfsp           -172  0/25
+  dqn          nfsp_ext       -225  0/15
+  dqn          deepcfr        -192  0/25
+  dqn          deepcfr_ext    -302  0/15
+  ppo          ppo_ext        -157  0/15
+  ppo          nfsp            +72  15/25
+  ppo          nfsp_ext        +92  11/15
+  ppo          deepcfr        +105  22/25
+  ppo          deepcfr_ext      -7  6/15
+  ppo_ext      nfsp           +178  15/15
+  ppo_ext      nfsp_ext       +204  9/9
+  ppo_ext      deepcfr        +180  15/15
+  ppo_ext      deepcfr_ext    +116  9/9
+  nfsp         nfsp_ext       -252  0/15
+  nfsp         deepcfr        -181  0/25
+  nfsp         deepcfr_ext    -142  0/15
+  nfsp_ext     deepcfr        -111  1/15
+  nfsp_ext     deepcfr_ext    -140  0/9
+  deepcfr      deepcfr_ext    -123  0/15

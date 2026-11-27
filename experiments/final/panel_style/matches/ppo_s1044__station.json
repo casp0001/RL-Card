@@ -1,0 +1,263 @@
+{
+ "agent": "ppo_s1044",
+ "algo": "ppo",
+ "seed": 1044,
+ "bot": "station",
+ "stats": {
+  "win rate (mbb/h)": {
+   "value": 172.5,
+   "n": 1000
+  },
+  "win rate SE (mbb/h)": {
+   "value": 84.92444773825316,
+   "n": 500
+  },
+  "VPIP": {
+   "value": 0.719,
+   "n": 1000
+  },
+  "PFR": {
+   "value": 0.573,
+   "n": 1000
+  },
+  "limp (SB completes)": {
+   "value": 0.268466704,
+   "n": 500
+  },
+  "SB open raise": {
+   "value": 0.5659521959999999,
+   "n": 500
+  },
+  "3-bet": {
+   "value": null,
+   "n": 0
+  },
+  "preflop fold to raise": {
+   "value": null,
+   "n": 0
+  },
+  "flop: bet when checked to": {
+   "value": 0.7570866032967033,
+   "n": 910
+  },
+  "flop: fold to bet": {
+   "value": null,
+   "n": 0
+  },
+  "flop: raise when bet into": {
+   "value": null,
+   "n": 0
+  },
+  "turn: bet when checked to": {
+   "value": 0.7576537389791184,
+   "n": 862
+  },
+  "turn: fold to bet": {
+   "value": null,
+   "n": 0
+  },
+  "turn: raise when bet into": {
+   "value": null,
+   "n": 0
+  },
+  "river: bet when checked to": {
+   "value": 0.8029363819796955,
+   "n": 788
+  },
+  "river: fold to bet": {
+   "value": null,
+   "n": 0
+  },
+  "river: raise when bet into": {
+   "value": null,
+   "n": 0
+  },
+  "aggression factor (post-flop)": {
+   "value": null,
+   "n": 2560
+  },
+  "c-bet": {
+   "value": 0.8045095479930192,
+   "n": 573
+  },
+  "WTSD": {
+   "value": 0.832967032967033,
+   "n": 910
+  },
+  "W$SD": {
+   "value": 0.5521108179419525,
+   "n": 758
+  },
+  "bluff rate (bet/raise | weak hand)": {
+   "value": 0.6440247651821862,
+   "n": 494
+  },
+  "bluff share of aggression": {
+   "value": 0.161107274614352,
+   "n": 1974.760201
+  },
+  "semi-bluff share of aggression": {
+   "value": 0.09995099298641374,
+   "n": 1974.760201
+  },
+  "value share of aggression": {
+   "value": 0.432562011107697,
+   "n": 1974.760201
+  },
+  "slow-play rate (no raise | equity >= 0.8)": {
+   "value": 0.09329691139240506,
+   "n": 395
+  },
+  "river: aggression while behind (share)": {
+   "value": 0.40779372105086575,
+   "n": 632.713869
+  },
+  "fold facing a bet": {
+   "value": 0.165581092,
+   "n": 500
+  },
+  "fold when equity < pot odds": {
+   "value": null,
+   "n": 0
+  },
+  "fold when equity >> pot odds": {
+   "value": 0.08727568627450981,
+   "n": 408
+  },
+  "free fold": {
+   "value": 0.05385435555555556,
+   "n": 3060
+  }
+ },
+ "bot_stats": {
+  "win rate (mbb/h)": {
+   "value": -172.5,
+   "n": 1000
+  },
+  "win rate SE (mbb/h)": {
+   "value": 84.92444773825316,
+   "n": 500
+  },
+  "VPIP": {
+   "value": 0.785,
+   "n": 1000
+  },
+  "PFR": {
+   "value": 0.0,
+   "n": 1000
+  },
+  "limp (SB completes)": {
+   "value": 1.0,
+   "n": 500
+  },
+  "SB open raise": {
+   "value": 0.0,
+   "n": 500
+  },
+  "3-bet": {
+   "value": 0.0,
+   "n": 573
+  },
+  "preflop fold to raise": {
+   "value": 0.0,
+   "n": 573
+  },
+  "flop: bet when checked to": {
+   "value": 0.0,
+   "n": 296
+  },
+  "flop: fold to bet": {
+   "value": 0.0,
+   "n": 718
+  },
+  "flop: raise when bet into": {
+   "value": 0.0,
+   "n": 718
+  },
+  "turn: bet when checked to": {
+   "value": 0.0,
+   "n": 151
+  },
+  "turn: fold to bet": {
+   "value": 0.0,
+   "n": 666
+  },
+  "turn: raise when bet into": {
+   "value": 0.0,
+   "n": 666
+  },
+  "river: bet when checked to": {
+   "value": 0.0,
+   "n": 128
+  },
+  "river: fold to bet": {
+   "value": 0.0,
+   "n": 637
+  },
+  "river: raise when bet into": {
+   "value": 0.0,
+   "n": 637
+  },
+  "aggression factor (post-flop)": {
+   "value": 0.0,
+   "n": 2596
+  },
+  "c-bet": {
+   "value": null,
+   "n": 0
+  },
+  "WTSD": {
+   "value": 0.8594104308390023,
+   "n": 882
+  },
+  "W$SD": {
+   "value": 0.4478891820580475,
+   "n": 758
+  },
+  "bluff rate (bet/raise | weak hand)": {
+   "value": 0.0,
+   "n": 566
+  },
+  "bluff share of aggression": {
+   "value": null,
+   "n": 0.0
+  },
+  "semi-bluff share of aggression": {
+   "value": null,
+   "n": 0.0
+  },
+  "value share of aggression": {
+   "value": null,
+   "n": 0.0
+  },
+  "slow-play rate (no raise | equity >= 0.8)": {
+   "value": 1.0,
+   "n": 358
+  },
+  "river: aggression while behind (share)": {
+   "value": null,
+   "n": 0.0
+  },
+  "fold facing a bet": {
+   "value": 0.0,
+   "n": 3094
+  },
+  "fold when equity < pot odds": {
+   "value": 0.0,
+   "n": 140
+  },
+  "fold when equity >> pot odds": {
+   "value": 0.0,
+   "n": 2226
+  },
+  "free fold": {
+   "value": 0.0,
+   "n": 721
+  }
+ },
+ "seconds": 57.445268699899316,
+ "settings": {
+  "deals": 500,
+  "seed": 50000000
+ }
+}

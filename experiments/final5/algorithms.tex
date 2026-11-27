@@ -1,0 +1,14 @@
+% Summary by algorithm (mean over seeds, sd = spread over seeds)
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+algorithm & agents & panel min & vs random & vs station & vs maniac & vs nit & vs tag & vs lag & LBR & best lower bound \\
+\midrule
+dqn & 5 & -1157 (sd 100) & +1338 (sd 79) & +218 (sd 23) & -1157 (sd 100) & -385 (sd 51) & -741 (sd 56) & -890 (sd 34) & +1357 (sd 57) & +1357 (sd 57) \\
+ppo & 5 & -316 (sd 49) & +1076 (sd 137) & +116 (sd 59) & -169 (sd 222) & -199 (sd 47) & -301 (sd 44) & -311 (sd 53) & +635 (sd 156) & +635 (sd 156) \\
+ppo\_ext & 3 & -251 (sd 48) & +1172 (sd 141) & +205 (sd 40) & -1 (sd 165) & -179 (sd 49) & -251 (sd 48) & -172 (sd 29) & +542 (sd 148) & +542 (sd 148) \\
+nfsp & 5 & -1095 (sd 49) & +1517 (sd 70) & +116 (sd 23) & +790 (sd 74) & -656 (sd 42) & -1025 (sd 33) & -1095 (sd 49) & +1569 (sd 67) & +1569 (sd 67) \\
+nfsp\_ext & 3 & -1036 (sd 106) & +1531 (sd 21) & +271 (sd 30) & +751 (sd 116) & -591 (sd 20) & -963 (sd 53) & -1036 (sd 106) & +1267 (sd 64) & +1267 (sd 64) \\
+deepcfr & 5 & -428 (sd 18) & +1010 (sd 62) & +275 (sd 23) & +531 (sd 67) & -344 (sd 18) & -419 (sd 19) & -423 (sd 17) & +589 (sd 36) & +589 (sd 36) \\
+deepcfr\_ext & 3 & -306 (sd 17) & +1185 (sd 37) & +332 (sd 18) & +321 (sd 47) & -261 (sd 7) & -306 (sd 17) & -290 (sd 23) & +523 (sd 19) & +523 (sd 19) \\
+\bottomrule
+\end{tabular}

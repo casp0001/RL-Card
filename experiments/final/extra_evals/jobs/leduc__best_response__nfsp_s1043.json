@@ -1,0 +1,21 @@
+{
+ "exploitability": 866.6666666666667,
+ "vs_equilibrium": -88.18591617369678,
+ "vs_random": 1013.5802469135801,
+ "actions": {
+  "call": 0.317208463888932,
+  "raise": 0.3515646562907823,
+  "fold": 0.08362397001167156,
+  "check": 0.24760290980861419
+ },
+ "spec": {
+  "game": "leduc",
+  "variant": "best_response",
+  "kind": "nfsp",
+  "algo": "nfsp",
+  "agent": "leduc_nfsp_s1043",
+  "seed": 1043,
+  "ckpt": "experiments\\tune\\leduc_nfsp_v1\\finalists\\trial_27\\seed_1043"
+ },
+ "seconds": 31.20360279083252
+}

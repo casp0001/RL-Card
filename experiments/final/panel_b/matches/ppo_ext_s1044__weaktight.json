@@ -1,0 +1,12 @@
+{
+ "agent": "ppo_ext_s1044",
+ "algo": "ppo_ext",
+ "seed": 1044,
+ "opponent": "weaktight",
+ "group": "rule",
+ "mean": 272.65,
+ "se": 19.437089689331533,
+ "deals": 5000,
+ "seconds": 9.591453313827515,
+ "eval_seed": 60000000
+}

@@ -1,0 +1,34 @@
+{
+ "panel": {
+  "min": -219.25,
+  "mean": -78.8,
+  "members": {
+   "random": 1143.5,
+   "station": 180.55,
+   "maniac": -136.55,
+   "nit": -10.55,
+   "tag": -208.2,
+   "lag": -219.25
+  },
+  "actions": {
+   "call": 0.18780636887711688,
+   "raise": 0.6355993144528207,
+   "fold": 0.13671392787372508,
+   "check": 0.03988038879633735
+  }
+ },
+ "lbr": {
+  "mean": 489.8,
+  "se": 37.50133947064316
+ },
+ "spec": {
+  "game": "limit",
+  "variant": "greedy",
+  "kind": "ppo",
+  "algo": "ppo",
+  "agent": "ppo_s1044",
+  "seed": 1044,
+  "ckpt": "experiments/tune/ppo_v2/finalists/trial_35/seed_1044"
+ },
+ "seconds": 500.9123170375824
+}

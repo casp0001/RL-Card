@@ -1,0 +1,12 @@
+{
+ "agent": "dqn_s1043",
+ "algo": "dqn",
+ "seed": 1043,
+ "opponent": "dqn_t19",
+ "group": "learned",
+ "mean": -31.375,
+ "se": 71.59341791276427,
+ "deals": 2000,
+ "seconds": 8.220974683761597,
+ "eval_seed": 60000000
+}

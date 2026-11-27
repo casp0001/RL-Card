@@ -1,0 +1,21 @@
+{
+ "exploitability": 774.4183098721209,
+ "vs_equilibrium": -26.27685997892055,
+ "vs_random": 652.0735947985777,
+ "actions": {
+  "call": 0.3520044768861574,
+  "raise": 0.3417180996000956,
+  "fold": 0.1509504294342976,
+  "check": 0.15532699407944947
+ },
+ "spec": {
+  "game": "leduc",
+  "variant": "current1",
+  "kind": "deepcfr",
+  "algo": "deepcfr",
+  "agent": "leduc_deepcfr_s1044",
+  "seed": 1044,
+  "ckpt": "experiments\\tune\\leduc_deepcfr_v1\\finalists\\trial_15\\seed_1044"
+ },
+ "seconds": 31.2815043926239
+}

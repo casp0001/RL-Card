@@ -1,0 +1,12 @@
+{
+ "agent": "deepcfr_s1044",
+ "algo": "deepcfr",
+ "seed": 1044,
+ "opponent": "chart",
+ "group": "rule",
+ "mean": -199.55,
+ "se": 32.69552353078002,
+ "deals": 5000,
+ "seconds": 10.394757986068726,
+ "eval_seed": 60000000
+}

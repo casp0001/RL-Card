@@ -1,0 +1,34 @@
+{
+ "panel": {
+  "min": -775.05,
+  "mean": -62.88000000000004,
+  "members": {
+   "random": 1409.3,
+   "station": 555.35,
+   "maniac": 1177.35,
+   "nit": -516.15,
+   "tag": -755.9,
+   "lag": -775.05
+  },
+  "actions": {
+   "call": 0.30358132414129935,
+   "raise": 0.39689956701011564,
+   "fold": 0.06739050803520273,
+   "check": 0.2321286008133823
+  }
+ },
+ "lbr": {
+  "mean": 1324.25,
+  "se": 51.046410595721035
+ },
+ "spec": {
+  "game": "limit",
+  "variant": "best_response",
+  "kind": "nfsp",
+  "algo": "nfsp",
+  "agent": "nfsp_s1046",
+  "seed": 1046,
+  "ckpt": "experiments/tune/nfsp_v3/extra_seeds/trial_33/seed_1046"
+ },
+ "seconds": 538.6539926528931
+}

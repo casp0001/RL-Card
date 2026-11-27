@@ -144,9 +144,10 @@ def build_parser():
     # Training loop
     parser.add_argument('--num_episodes', type=int, default=200_000)
     add_panel_args(parser)
-    parser.add_argument('--obs', type=str, default='rich', choices=['rich', 'rlcard'],
+    parser.add_argument('--obs', type=str, default='rich', choices=['rich', 'rich_hs', 'rlcard'],
                         help="Observation encoding: 'rich' (153 values: position, own vs board cards, "
-                             "betting sequence; see obs_encoding.py) or RLCard's default 72-value one")
+                             "betting sequence; see obs_encoding.py), 'rich_hs' (rich + 2 hand-strength "
+                             "features, hand_strength.py) or RLCard's default 72-value one")
     parser.add_argument('--save_model', type=str2bool, default=True,
                         help='Save checkpoints (tune.py turns this off for trials)')
     parser.add_argument('--evaluate_every', type=int, default=10_000,

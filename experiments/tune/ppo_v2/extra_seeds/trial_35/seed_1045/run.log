@@ -1,0 +1,85 @@
+
+----------------------------------------
+  episode      |  99999
+  reward       |  -1393.5
+----------------------------------------
+[Episode 99999] panel min -1393.5  mean -657.4 mbb/h  |  random +1846±110  station -60±54  maniac +286±155  nit -740±124  tag -1394±137  lag -1378±140
+[Episode 99999]   actions: call=31% raise=57% fold=2% check=11%  (34s)
+  updates: 61 | policy: 0.00190 | value: 71.66390 | entropy: 0.6597 | approx_kl: 0.00630
+
+----------------------------------------
+  episode      |  199999
+  reward       |  -648.0
+----------------------------------------
+[Episode 199999] panel min -648.0  mean -274.7 mbb/h  |  random +1628±94  station +220±41  maniac +178±56  nit -544±91  tag -648±84  lag -580±77
+[Episode 199999]   actions: call=49% raise=35% fold=0% check=16%  (18s)
+  updates: 158 | policy: 0.00443 | value: 35.85479 | entropy: 0.4467 | approx_kl: 0.00622
+
+----------------------------------------
+  episode      |  299999
+  reward       |  -572.0
+----------------------------------------
+[Episode 299999] panel min -572.0  mean -219.5 mbb/h  |  random +1540±89  station +422±52  maniac +68±32  nit -460±84  tag -572±76  lag -556±67
+[Episode 299999]   actions: call=52% raise=31% fold=0% check=17%  (14s)
+  updates: 268 | policy: 0.00297 | value: 29.41078 | entropy: 0.3516 | approx_kl: 0.00967
+
+----------------------------------------
+  episode      |  399999
+  reward       |  -471.0
+----------------------------------------
+[Episode 399999] panel min -471.0  mean -182.3 mbb/h  |  random +1472±98  station +303±49  maniac +138±31  nit -424±92  tag -471±83  lag -458±72
+[Episode 399999]   actions: call=52% raise=36% fold=0% check=11%  (13s)
+  updates: 376 | policy: 0.00009 | value: 29.77646 | entropy: 0.2835 | approx_kl: 0.00359
+
+----------------------------------------
+  episode      |  499999
+  reward       |  -534.0
+----------------------------------------
+[Episode 499999] panel min -534.0  mean -215.7 mbb/h  |  random +1576±100  station +267±41  maniac +83±26  nit -461±96  tag -534±82  lag -434±71
+[Episode 499999]   actions: call=54% raise=37% fold=0% check=8%  (13s)
+  updates: 483 | policy: 0.00311 | value: 30.81910 | entropy: 0.2113 | approx_kl: 0.00313
+
+----------------------------------------
+  episode      |  599999
+  reward       |  -495.0
+----------------------------------------
+[Episode 599999] panel min -495.0  mean -153.3 mbb/h  |  random +1362±92  station +440±51  maniac +124±25  nit -437±86  tag -495±72  lag -398±65
+[Episode 599999]   actions: call=55% raise=31% fold=0% check=14%  (14s)
+  updates: 590 | policy: -0.00049 | value: 25.19114 | entropy: 0.2364 | approx_kl: 0.00358
+
+----------------------------------------
+  episode      |  699999
+  reward       |  -460.5
+----------------------------------------
+[Episode 699999] panel min -460.5  mean -135.0 mbb/h  |  random +1357±95  station +398±61  maniac +166±36  nit -460±85  tag -444±77  lag -334±72
+[Episode 699999]   actions: call=55% raise=32% fold=1% check=12%  (12s)
+  updates: 696 | policy: 0.00040 | value: 27.99197 | entropy: 0.2403 | approx_kl: 0.00767
+
+----------------------------------------
+  episode      |  799999
+  reward       |  -485.0
+----------------------------------------
+[Episode 799999] panel min -485.0  mean -291.6 mbb/h  |  random +1414±98  station +208±63  maniac -400±203  nit -316±99  tag -464±116  lag -485±128
+[Episode 799999]   actions: call=27% raise=59% fold=8% check=5%  (12s)
+  updates: 762 | policy: -0.00241 | value: 31.14832 | entropy: 0.5204 | approx_kl: 0.01046
+
+----------------------------------------
+  episode      |  899999
+  reward       |  -473.5
+----------------------------------------
+[Episode 899999] panel min -473.5  mean -188.1 mbb/h  |  random +1156±94  station +222±80  maniac -8±164  nit -272±83  tag -409±103  lag -474±114
+[Episode 899999]   actions: call=31% raise=53% fold=11% check=5%  (11s)
+  updates: 830 | policy: -0.00253 | value: 31.05361 | entropy: 0.5461 | approx_kl: 0.01065
+
+----------------------------------------
+  episode      |  999999
+  reward       |  -449.5
+----------------------------------------
+[Episode 999999] panel min -449.5  mean -223.1 mbb/h  |  random +1194±89  station +136±90  maniac -177±165  nit -199±82  tag -426±105  lag -450±120
+[Episode 999999]   actions: call=31% raise=50% fold=13% check=5%  (10s)
+  updates: 899 | policy: 0.01394 | value: 30.58165 | entropy: 0.5427 | approx_kl: 0.03970
+
+Logs saved in experiments\tune\ppo_v2\extra_seeds\trial_35\seed_1045/
+
+Model saved to experiments\tune\ppo_v2\extra_seeds\trial_35\seed_1045/
+Learning curve saved to experiments\tune\ppo_v2\extra_seeds\trial_35\seed_1045/fig.png

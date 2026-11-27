@@ -348,6 +348,31 @@ def compute_stats(hands, role='agent', t=THRESHOLDS):
     return stats
 
 
+def equity_fold_correlation(hands, role='agent', min_decisions=30):
+    ''' Spearman rank correlation between the hand's equity (against a random
+    hand) and P(fold) at the decisions facing a bet, per street group
+    ('pre-flop', 'flop and turn', 'river'); None where there are fewer than
+    min_decisions such decisions. Close to -1: folds weak hands, continues
+    with strong ones (experiments/analysis/equity_use.py, thesis Table
+    tab:equity-use). '''
+    from scipy.stats import spearmanr
+    groups = {'pre-flop': [], 'flop and turn': [], 'river': []}
+    for h in hands:
+        for d in h['decisions']:
+            if d['role'] != role or d['to_call_bb'] <= 0 or 'fold' not in d['legal']:
+                continue
+            g = 'pre-flop' if d['street'] == 'preflop' else ('river' if d['street'] == 'river' else 'flop and turn')
+            groups[g].append((d['equity'], _p(d, 'fold')))
+    out = {}
+    for g, xs in groups.items():
+        if len(xs) < min_decisions or len({p for _, p in xs}) < 2:
+            out[g] = None
+        else:
+            e, p = zip(*xs)
+            out[g] = float(spearmanr(e, p)[0])
+    return out
+
+
 def format_stats(stats, title=''):
     lines = [title] if title else []
     for name, (value, n) in stats.items():

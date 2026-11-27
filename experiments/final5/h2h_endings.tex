@@ -1,0 +1,28 @@
+% How the hands end (first algorithm's view)
+\begin{tabular}{lrrrrr}
+\toprule
+match & showdown & first folds & second folds & first wins at showdown & first wins without showdown \\
+\midrule
+dqn vs ppo & 26\% & 38\% & 35\% & +129 & -303 \\
+dqn vs ppo\_ext & 30\% & 37\% & 32\% & -21 & -265 \\
+dqn vs nfsp & 38\% & 38\% & 24\% & +822 & -994 \\
+dqn vs nfsp\_ext & 39\% & 40\% & 21\% & +685 & -909 \\
+dqn vs deepcfr & 35\% & 33\% & 32\% & +301 & -493 \\
+dqn vs deepcfr\_ext & 30\% & 37\% & 33\% & +338 & -639 \\
+ppo vs ppo\_ext & 30\% & 37\% & 33\% & -108 & -49 \\
+ppo vs nfsp & 38\% & 38\% & 24\% & +667 & -594 \\
+ppo vs nfsp\_ext & 36\% & 38\% & 26\% & +482 & -390 \\
+ppo vs deepcfr & 33\% & 30\% & 37\% & +213 & -108 \\
+ppo vs deepcfr\_ext & 30\% & 36\% & 34\% & +261 & -269 \\
+ppo\_ext vs nfsp & 39\% & 37\% & 24\% & +869 & -691 \\
+ppo\_ext vs nfsp\_ext & 38\% & 37\% & 26\% & +698 & -494 \\
+ppo\_ext vs deepcfr & 35\% & 29\% & 37\% & +307 & -126 \\
+ppo\_ext vs deepcfr\_ext & 32\% & 33\% & 34\% & +345 & -229 \\
+nfsp vs nfsp\_ext & 53\% & 24\% & 24\% & -386 & +135 \\
+nfsp vs deepcfr & 44\% & 21\% & 35\% & -453 & +272 \\
+nfsp vs deepcfr\_ext & 43\% & 22\% & 35\% & -495 & +352 \\
+nfsp\_ext vs deepcfr & 43\% & 21\% & 36\% & -262 & +151 \\
+nfsp\_ext vs deepcfr\_ext & 41\% & 24\% & 35\% & -300 & +160 \\
+deepcfr vs deepcfr\_ext & 37\% & 35\% & 28\% & -15 & -108 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,27 @@
+07:07:07  deepcfr_s1045 vs chart: -210 +/- 32 (28s)
+07:07:40  deepcfr_s1045 vs trapper: -391 +/- 29 (32s)
+07:08:03  deepcfr_s1045 vs weaktight: +47 +/- 19 (23s)
+
+INFO - Restoring model from checkpoint...
+07:08:18  deepcfr_s1045 vs dqn_t0: +208 +/- 49 (15s)
+
+INFO - Restoring model from checkpoint...
+07:08:34  deepcfr_s1045 vs dqn_t19: +38 +/- 67 (16s)
+
+INFO - Restoring model from checkpoint...
+07:08:48  deepcfr_s1045 vs ppo_t0: -36 +/- 41 (14s)
+
+INFO - Restoring model from checkpoint...
+07:09:02  deepcfr_s1045 vs ppo_t32: +1 +/- 63 (15s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+07:09:17  deepcfr_s1045 vs nfsp_t17: +199 +/- 67 (15s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+07:09:33  deepcfr_s1045 vs nfsp_t44: +246 +/- 69 (16s)
+07:09:43  deepcfr_s1045 vs deepcfr_t0: -14 +/- 47 (10s)
+07:09:52  deepcfr_s1045 vs deepcfr_t24: -8 +/- 41 (9s)

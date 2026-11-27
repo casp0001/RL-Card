@@ -1,0 +1,5 @@
+set,unit,n,Spearman h2h vs negated exploitability
+all configurations,agents,36,+0.52
+all configurations,configurations,12,+0.57
+winners only,agents,12,+0.31
+winners only,configurations,4,+0.40

@@ -1,0 +1,14 @@
+% Head-to-head by algorithm (mean over all seed pairs)
+\begin{tabular}{lrrrrrrr}
+\toprule
+algorithm & dqn & ppo & ppo\_ext & nfsp & nfsp\_ext & deepcfr & deepcfr\_ext \\
+\midrule
+dqn & -- & -174 $\pm$ 55 (sd 115) & -286 $\pm$ 48 (sd 79) & -172 $\pm$ 36 (sd 78) & -225 $\pm$ 44 (sd 85) & -192 $\pm$ 33 (sd 68) & -302 $\pm$ 31 (sd 62) \\
+ppo & +174 $\pm$ 55 (sd 115) & -- & -157 $\pm$ 35 (sd 65) & +72 $\pm$ 55 (sd 114) & +92 $\pm$ 54 (sd 108) & +105 $\pm$ 40 (sd 81) & -7 $\pm$ 40 (sd 79) \\
+ppo\_ext & +286 $\pm$ 48 (sd 79) & +157 $\pm$ 35 (sd 65) & -- & +178 $\pm$ 62 (sd 93) & +204 $\pm$ 44 (sd 62) & +180 $\pm$ 17 (sd 24) & +116 $\pm$ 24 (sd 33) \\
+nfsp & +172 $\pm$ 36 (sd 78) & -72 $\pm$ 55 (sd 114) & -178 $\pm$ 62 (sd 93) & -- & -252 $\pm$ 43 (sd 73) & -181 $\pm$ 30 (sd 65) & -142 $\pm$ 40 (sd 73) \\
+nfsp\_ext & +225 $\pm$ 44 (sd 85) & -92 $\pm$ 54 (sd 108) & -204 $\pm$ 44 (sd 62) & +252 $\pm$ 43 (sd 73) & -- & -111 $\pm$ 35 (sd 54) & -140 $\pm$ 31 (sd 46) \\
+deepcfr & +192 $\pm$ 33 (sd 68) & -105 $\pm$ 40 (sd 81) & -180 $\pm$ 17 (sd 24) & +181 $\pm$ 30 (sd 65) & +111 $\pm$ 35 (sd 54) & -- & -123 $\pm$ 20 (sd 37) \\
+deepcfr\_ext & +302 $\pm$ 31 (sd 62) & +7 $\pm$ 40 (sd 79) & -116 $\pm$ 24 (sd 33) & +142 $\pm$ 40 (sd 73) & +140 $\pm$ 31 (sd 46) & +123 $\pm$ 20 (sd 37) & -- \\
+\bottomrule
+\end{tabular}

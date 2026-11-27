@@ -1,0 +1,30 @@
+{
+ "study": "nfsp_v3",
+ "trial": 33,
+ "seed": 1045,
+ "budget": 2000000,
+ "params": {
+  "rl_learning_rate": 5.399790117221206e-06,
+  "sl_learning_rate": 0.001651998752669914,
+  "anticipatory_param": 0.032663786525574307,
+  "reservoir_buffer_capacity": 354192,
+  "q_replay_memory_size": 78922,
+  "q_epsilon_start": 0.021407987140248542,
+  "layers": "256 256",
+  "train_every": 16,
+  "opponent_update_every": 18149
+ },
+ "history": [
+  -1895.5,
+  -1764.5,
+  -1417.0,
+  -1163.5,
+  -999.5,
+  -1093.0,
+  -1221.5,
+  -1062.0,
+  -1046.0,
+  -1002.5
+ ],
+ "hours": 2.5180663510163623
+}

@@ -1,0 +1,5 @@
+measure,SD between algorithms,SD between configurations,SD between seeds,"between configurations, per algorithm","between seeds, per algorithm"
+LBR,546,317,455,DQN 553 PPO 302 NFSP 56 Deep CFR 44,DQN 873 PPO 216 NFSP 127 Deep CFR 51
+h2h vs other algorithms,139,96,128,DQN 121 PPO 119 NFSP 8 Deep CFR 88,DQN 214 PPO 134 NFSP 28 Deep CFR 24
+panel min,357,192,258,DQN 177 PPO 339 NFSP 13 Deep CFR 23,DQN 477 PPO 184 NFSP 66 Deep CFR 28
+panel mean,250,92,183,DQN 147 PPO 106 NFSP 16 Deep CFR 34,DQN 355 PPO 72 NFSP 39 Deep CFR 23

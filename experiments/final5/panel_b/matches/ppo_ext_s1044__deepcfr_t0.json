@@ -1,0 +1,12 @@
+{
+ "agent": "ppo_ext_s1044",
+ "algo": "ppo_ext",
+ "seed": 1044,
+ "opponent": "deepcfr_t0",
+ "group": "learned",
+ "mean": 152.875,
+ "se": 48.29042321904869,
+ "deals": 2000,
+ "seconds": 5.151392221450806,
+ "eval_seed": 60000000
+}

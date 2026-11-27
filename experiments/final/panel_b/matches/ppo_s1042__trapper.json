@@ -1,0 +1,12 @@
+{
+ "agent": "ppo_s1042",
+ "algo": "ppo",
+ "seed": 1042,
+ "opponent": "trapper",
+ "group": "rule",
+ "mean": -311.65,
+ "se": 25.740626866381763,
+ "deals": 5000,
+ "seconds": 15.69327425956726,
+ "eval_seed": 60000000
+}

@@ -1,0 +1,12 @@
+{
+ "agent": "dqn_s1044",
+ "algo": "dqn",
+ "seed": 1044,
+ "opponent": "trapper",
+ "group": "rule",
+ "mean": -546.25,
+ "se": 33.33807092341396,
+ "deals": 5000,
+ "seconds": 12.106864213943481,
+ "eval_seed": 60000000
+}

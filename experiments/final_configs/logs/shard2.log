@@ -1,0 +1,340 @@
+shard 2/4: 78 reused, 147 to run
+
+INFO - Restoring model from checkpoint...
+    dqn_t0_s1044 LBR 250/5000 deals: +3924.0 +/- 309.4 (23s)
+    dqn_t0_s1044 LBR 500/5000 deals: +3932.0 +/- 224.5 (48s)
+    dqn_t0_s1044 LBR 750/5000 deals: +3878.7 +/- 178.8 (72s)
+    dqn_t0_s1044 LBR 1000/5000 deals: +3881.0 +/- 154.6 (95s)
+    dqn_t0_s1044 LBR 1250/5000 deals: +3948.0 +/- 139.8 (134s)
+    dqn_t0_s1044 LBR 1500/5000 deals: +3885.3 +/- 127.3 (168s)
+    dqn_t0_s1044 LBR 1750/5000 deals: +3890.6 +/- 118.0 (191s)
+    dqn_t0_s1044 LBR 2000/5000 deals: +3895.0 +/- 110.5 (214s)
+    dqn_t0_s1044 LBR 2250/5000 deals: +3860.9 +/- 104.4 (237s)
+    dqn_t0_s1044 LBR 2500/5000 deals: +3879.2 +/- 98.4 (261s)
+    dqn_t0_s1044 LBR 2750/5000 deals: +3887.8 +/- 93.5 (285s)
+    dqn_t0_s1044 LBR 3000/5000 deals: +3908.5 +/- 90.1 (308s)
+    dqn_t0_s1044 LBR 3250/5000 deals: +3932.2 +/- 86.5 (330s)
+    dqn_t0_s1044 LBR 3500/5000 deals: +3939.7 +/- 83.6 (353s)
+    dqn_t0_s1044 LBR 3750/5000 deals: +3935.6 +/- 80.9 (381s)
+    dqn_t0_s1044 LBR 4000/5000 deals: +3971.6 +/- 78.5 (396s)
+    dqn_t0_s1044 LBR 4250/5000 deals: +3997.1 +/- 76.2 (413s)
+    dqn_t0_s1044 LBR 4500/5000 deals: +3972.9 +/- 73.5 (432s)
+    dqn_t0_s1044 LBR 4750/5000 deals: +4000.3 +/- 71.9 (452s)
+    dqn_t0_s1044 LBR 5000/5000 deals: +4008.6 +/- 70.0 (471s)
+[1/147] lbr:dqn_t0_s1044: +4008.6 +/- 70.0  (471s)
+
+INFO - Restoring model from checkpoint...
+    ppo_t0_s1042 LBR 250/5000 deals: +638.0 +/- 117.8 (14s)
+    ppo_t0_s1042 LBR 500/5000 deals: +462.5 +/- 82.3 (27s)
+    ppo_t0_s1042 LBR 750/5000 deals: +451.3 +/- 68.2 (42s)
+    ppo_t0_s1042 LBR 1000/5000 deals: +457.2 +/- 59.7 (56s)
+    ppo_t0_s1042 LBR 1250/5000 deals: +486.2 +/- 54.1 (71s)
+    ppo_t0_s1042 LBR 1500/5000 deals: +504.2 +/- 49.7 (86s)
+    ppo_t0_s1042 LBR 1750/5000 deals: +503.4 +/- 45.7 (100s)
+    ppo_t0_s1042 LBR 2000/5000 deals: +489.9 +/- 42.9 (115s)
+    ppo_t0_s1042 LBR 2250/5000 deals: +517.3 +/- 40.6 (129s)
+    ppo_t0_s1042 LBR 2500/5000 deals: +512.3 +/- 38.5 (144s)
+    ppo_t0_s1042 LBR 2750/5000 deals: +498.7 +/- 36.6 (159s)
+    ppo_t0_s1042 LBR 3000/5000 deals: +488.9 +/- 35.3 (173s)
+    ppo_t0_s1042 LBR 3250/5000 deals: +483.6 +/- 33.8 (190s)
+    ppo_t0_s1042 LBR 3500/5000 deals: +462.6 +/- 32.5 (205s)
+    ppo_t0_s1042 LBR 3750/5000 deals: +461.7 +/- 31.4 (219s)
+    ppo_t0_s1042 LBR 4000/5000 deals: +463.1 +/- 30.3 (233s)
+    ppo_t0_s1042 LBR 4250/5000 deals: +457.4 +/- 29.4 (244s)
+    ppo_t0_s1042 LBR 4500/5000 deals: +459.2 +/- 28.4 (253s)
+    ppo_t0_s1042 LBR 4750/5000 deals: +453.7 +/- 27.6 (263s)
+    ppo_t0_s1042 LBR 5000/5000 deals: +472.7 +/- 27.0 (273s)
+[2/147] lbr:ppo_t0_s1042: +472.7 +/- 27.0  (273s)
+
+INFO - Restoring model from checkpoint...
+    ppo_t32_s1043 LBR 250/5000 deals: +1438.0 +/- 287.1 (11s)
+    ppo_t32_s1043 LBR 500/5000 deals: +1280.5 +/- 196.3 (22s)
+    ppo_t32_s1043 LBR 750/5000 deals: +1334.7 +/- 157.1 (34s)
+    ppo_t32_s1043 LBR 1000/5000 deals: +1313.8 +/- 132.9 (47s)
+    ppo_t32_s1043 LBR 1250/5000 deals: +1372.8 +/- 119.8 (61s)
+    ppo_t32_s1043 LBR 1500/5000 deals: +1300.7 +/- 109.3 (74s)
+    ppo_t32_s1043 LBR 1750/5000 deals: +1328.7 +/- 101.6 (87s)
+    ppo_t32_s1043 LBR 2000/5000 deals: +1384.4 +/- 95.0 (99s)
+    ppo_t32_s1043 LBR 2250/5000 deals: +1408.6 +/- 89.4 (110s)
+    ppo_t32_s1043 LBR 2500/5000 deals: +1407.0 +/- 84.5 (123s)
+    ppo_t32_s1043 LBR 2750/5000 deals: +1436.8 +/- 81.3 (135s)
+    ppo_t32_s1043 LBR 3000/5000 deals: +1417.8 +/- 78.4 (147s)
+    ppo_t32_s1043 LBR 3250/5000 deals: +1454.6 +/- 75.0 (159s)
+    ppo_t32_s1043 LBR 3500/5000 deals: +1414.6 +/- 71.7 (171s)
+    ppo_t32_s1043 LBR 3750/5000 deals: +1430.1 +/- 69.1 (184s)
+    ppo_t32_s1043 LBR 4000/5000 deals: +1411.4 +/- 66.8 (202s)
+    ppo_t32_s1043 LBR 4250/5000 deals: +1396.2 +/- 65.0 (218s)
+    ppo_t32_s1043 LBR 4500/5000 deals: +1382.6 +/- 62.9 (234s)
+    ppo_t32_s1043 LBR 4750/5000 deals: +1380.3 +/- 61.3 (250s)
+    ppo_t32_s1043 LBR 5000/5000 deals: +1379.1 +/- 59.7 (265s)
+[3/147] lbr:ppo_t32_s1043: +1379.1 +/- 59.7  (265s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+    nfsp_t17_s1044 LBR 250/5000 deals: +2050.0 +/- 274.1 (15s)
+    nfsp_t17_s1044 LBR 500/5000 deals: +1937.0 +/- 199.3 (31s)
+    nfsp_t17_s1044 LBR 750/5000 deals: +1829.3 +/- 158.7 (47s)
+    nfsp_t17_s1044 LBR 1000/5000 deals: +1890.8 +/- 135.3 (63s)
+    nfsp_t17_s1044 LBR 1250/5000 deals: +1905.2 +/- 122.4 (80s)
+    nfsp_t17_s1044 LBR 1500/5000 deals: +1922.5 +/- 109.9 (96s)
+    nfsp_t17_s1044 LBR 1750/5000 deals: +1896.1 +/- 101.3 (112s)
+    nfsp_t17_s1044 LBR 2000/5000 deals: +1879.0 +/- 94.9 (126s)
+    nfsp_t17_s1044 LBR 2250/5000 deals: +1842.7 +/- 88.6 (143s)
+    nfsp_t17_s1044 LBR 2500/5000 deals: +1854.4 +/- 83.7 (160s)
+    nfsp_t17_s1044 LBR 2750/5000 deals: +1859.9 +/- 80.0 (174s)
+    nfsp_t17_s1044 LBR 3000/5000 deals: +1868.1 +/- 76.7 (192s)
+    nfsp_t17_s1044 LBR 3250/5000 deals: +1837.8 +/- 73.3 (210s)
+    nfsp_t17_s1044 LBR 3500/5000 deals: +1760.4 +/- 70.9 (225s)
+    nfsp_t17_s1044 LBR 3750/5000 deals: +1751.2 +/- 68.5 (241s)
+    nfsp_t17_s1044 LBR 4000/5000 deals: +1747.8 +/- 66.2 (257s)
+    nfsp_t17_s1044 LBR 4250/5000 deals: +1730.3 +/- 64.5 (274s)
+    nfsp_t17_s1044 LBR 4500/5000 deals: +1723.6 +/- 62.5 (290s)
+    nfsp_t17_s1044 LBR 4750/5000 deals: +1701.8 +/- 61.0 (305s)
+    nfsp_t17_s1044 LBR 5000/5000 deals: +1701.5 +/- 59.4 (322s)
+[4/147] lbr:nfsp_t17_s1044: +1701.5 +/- 59.4  (322s)
+    deepcfr_t0_s1042 LBR 250/5000 deals: +325.0 +/- 191.6 (17s)
+    deepcfr_t0_s1042 LBR 500/5000 deals: +333.0 +/- 137.4 (31s)
+    deepcfr_t0_s1042 LBR 750/5000 deals: +471.3 +/- 111.4 (44s)
+    deepcfr_t0_s1042 LBR 1000/5000 deals: +522.8 +/- 96.9 (57s)
+    deepcfr_t0_s1042 LBR 1250/5000 deals: +493.2 +/- 86.4 (72s)
+    deepcfr_t0_s1042 LBR 1500/5000 deals: +490.5 +/- 78.6 (85s)
+    deepcfr_t0_s1042 LBR 1750/5000 deals: +520.6 +/- 71.9 (102s)
+    deepcfr_t0_s1042 LBR 2000/5000 deals: +549.5 +/- 67.2 (119s)
+    deepcfr_t0_s1042 LBR 2250/5000 deals: +564.6 +/- 63.0 (138s)
+    deepcfr_t0_s1042 LBR 2500/5000 deals: +553.4 +/- 59.4 (158s)
+    deepcfr_t0_s1042 LBR 2750/5000 deals: +536.4 +/- 56.7 (177s)
+    deepcfr_t0_s1042 LBR 3000/5000 deals: +506.8 +/- 54.6 (196s)
+    deepcfr_t0_s1042 LBR 3250/5000 deals: +504.7 +/- 52.1 (212s)
+    deepcfr_t0_s1042 LBR 3500/5000 deals: +491.1 +/- 50.2 (226s)
+    deepcfr_t0_s1042 LBR 3750/5000 deals: +485.0 +/- 48.7 (241s)
+    deepcfr_t0_s1042 LBR 4000/5000 deals: +473.7 +/- 47.1 (255s)
+    deepcfr_t0_s1042 LBR 4250/5000 deals: +468.3 +/- 45.4 (269s)
+    deepcfr_t0_s1042 LBR 4500/5000 deals: +467.8 +/- 44.0 (282s)
+    deepcfr_t0_s1042 LBR 4750/5000 deals: +471.6 +/- 42.7 (295s)
+    deepcfr_t0_s1042 LBR 5000/5000 deals: +461.7 +/- 41.6 (308s)
+[5/147] lbr:deepcfr_t0_s1042: +461.7 +/- 41.6  (308s)
+    deepcfr_t24_s1043 LBR 250/5000 deals: +677.0 +/- 180.2 (9s)
+    deepcfr_t24_s1043 LBR 500/5000 deals: +627.0 +/- 129.2 (17s)
+    deepcfr_t24_s1043 LBR 750/5000 deals: +719.0 +/- 105.1 (26s)
+    deepcfr_t24_s1043 LBR 1000/5000 deals: +698.0 +/- 89.0 (35s)
+    deepcfr_t24_s1043 LBR 1250/5000 deals: +685.8 +/- 81.5 (46s)
+    deepcfr_t24_s1043 LBR 1500/5000 deals: +682.7 +/- 73.7 (58s)
+    deepcfr_t24_s1043 LBR 1750/5000 deals: +725.4 +/- 67.6 (68s)
+    deepcfr_t24_s1043 LBR 2000/5000 deals: +694.1 +/- 63.2 (77s)
+    deepcfr_t24_s1043 LBR 2250/5000 deals: +703.3 +/- 59.8 (88s)
+    deepcfr_t24_s1043 LBR 2500/5000 deals: +676.8 +/- 56.7 (98s)
+    deepcfr_t24_s1043 LBR 2750/5000 deals: +670.7 +/- 53.9 (108s)
+    deepcfr_t24_s1043 LBR 3000/5000 deals: +662.5 +/- 52.1 (118s)
+    deepcfr_t24_s1043 LBR 3250/5000 deals: +680.3 +/- 50.1 (127s)
+    deepcfr_t24_s1043 LBR 3500/5000 deals: +647.7 +/- 48.2 (136s)
+    deepcfr_t24_s1043 LBR 3750/5000 deals: +650.2 +/- 46.6 (145s)
+    deepcfr_t24_s1043 LBR 4000/5000 deals: +663.9 +/- 45.4 (154s)
+    deepcfr_t24_s1043 LBR 4250/5000 deals: +648.5 +/- 44.1 (163s)
+    deepcfr_t24_s1043 LBR 4500/5000 deals: +651.5 +/- 42.8 (171s)
+    deepcfr_t24_s1043 LBR 4750/5000 deals: +645.9 +/- 41.5 (180s)
+    deepcfr_t24_s1043 LBR 5000/5000 deals: +646.9 +/- 40.6 (189s)
+[6/147] lbr:deepcfr_t24_s1043: +646.9 +/- 40.6  (189s)
+[7/147] panel:dqn_t0_s1044: min -2300.3  (299s)
+[8/147] panel:ppo_t0_s1042: min -448.8  (129s)
+[9/147] panel:ppo_t32_s1043: min -909.0  (114s)
+[10/147] panel:nfsp_t17_s1044: min -1137.4  (125s)
+[11/147] panel:deepcfr_t0_s1042: min -432.9  (100s)
+[12/147] panel:deepcfr_t24_s1043: min -417.8  (127s)
+
+INFO - Restoring model from checkpoint...
+[13/147] h2h:dqn_t7_s1042:dqn_t0_s1044: +334.8 +/- 85.3  (14s)
+[14/147] h2h:dqn_t7_s1042:ppo_t0_s1042: -85.2 +/- 48.8  (11s)
+[15/147] h2h:dqn_t7_s1042:ppo_t32_s1043: +192.4 +/- 70.2  (10s)
+[16/147] h2h:dqn_t7_s1042:nfsp_t17_s1044: -141.9 +/- 81.7  (11s)
+[17/147] h2h:dqn_t7_s1042:deepcfr_t0_s1042: -353.0 +/- 67.6  (9s)
+[18/147] h2h:dqn_t7_s1042:deepcfr_t24_s1043: -109.1 +/- 64.0  (9s)
+
+INFO - Restoring model from checkpoint...
+[19/147] h2h:dqn_t7_s1043:dqn_t0_s1044: +155.1 +/- 99.9  (13s)
+[20/147] h2h:dqn_t7_s1043:ppo_t0_s1042: -95.6 +/- 51.5  (9s)
+[21/147] h2h:dqn_t7_s1043:ppo_t32_s1043: +190.5 +/- 79.1  (8s)
+[22/147] h2h:dqn_t7_s1043:nfsp_t17_s1044: -278.5 +/- 88.9  (10s)
+[23/147] h2h:dqn_t7_s1043:deepcfr_t0_s1042: -265.1 +/- 70.2  (10s)
+[24/147] h2h:dqn_t7_s1043:deepcfr_t24_s1043: -81.2 +/- 67.7  (9s)
+
+INFO - Restoring model from checkpoint...
+[25/147] h2h:dqn_t7_s1044:dqn_t0_s1044: +364.2 +/- 94.1  (12s)
+[26/147] h2h:dqn_t7_s1044:ppo_t0_s1042: -83.0 +/- 51.5  (8s)
+[27/147] h2h:dqn_t7_s1044:ppo_t32_s1043: +124.1 +/- 76.1  (9s)
+[28/147] h2h:dqn_t7_s1044:nfsp_t17_s1044: -142.1 +/- 87.8  (11s)
+[29/147] h2h:dqn_t7_s1044:deepcfr_t0_s1042: -357.8 +/- 69.4  (9s)
+[30/147] h2h:dqn_t7_s1044:deepcfr_t24_s1043: -132.4 +/- 66.6  (10s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[31/147] h2h:dqn_t0_s1042:dqn_t19_s1044: -84.8 +/- 45.5  (11s)
+[32/147] h2h:dqn_t0_s1042:ppo_t0_s1042: -127.0 +/- 44.0  (9s)
+[33/147] h2h:dqn_t0_s1042:ppo_t32_s1043: +114.6 +/- 54.1  (9s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[34/147] h2h:dqn_t0_s1042:nfsp_t33_s1044: -280.2 +/- 59.7  (12s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[35/147] h2h:dqn_t0_s1042:nfsp_t44_s1042: -179.6 +/- 58.5  (9s)
+[36/147] h2h:dqn_t0_s1042:deepcfr_t27_s1043: -281.5 +/- 50.5  (9s)
+[37/147] h2h:dqn_t0_s1042:deepcfr_t0_s1044: -267.5 +/- 55.2  (9s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[38/147] h2h:dqn_t0_s1043:dqn_t19_s1042: +119.6 +/- 85.8  (13s)
+
+INFO - Restoring model from checkpoint...
+[39/147] h2h:dqn_t0_s1043:ppo_t35_s1043: +134.8 +/- 66.8  (11s)
+
+INFO - Restoring model from checkpoint...
+[40/147] h2h:dqn_t0_s1043:ppo_t0_s1044: +525.9 +/- 51.8  (8s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[41/147] h2h:dqn_t0_s1043:nfsp_t33_s1042: +87.1 +/- 103.4  (12s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[42/147] h2h:dqn_t0_s1043:nfsp_t17_s1043: +56.9 +/- 107.1  (11s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[43/147] h2h:dqn_t0_s1043:nfsp_t44_s1044: -74.9 +/- 107.1  (12s)
+[44/147] h2h:dqn_t0_s1043:deepcfr_t0_s1042: -240.6 +/- 84.4  (11s)
+[45/147] h2h:dqn_t0_s1043:deepcfr_t24_s1043: +62.5 +/- 80.9  (11s)
+[46/147] h2h:dqn_t0_s1044:dqn_t19_s1044: -710.8 +/- 96.6  (15s)
+[47/147] h2h:dqn_t0_s1044:ppo_t0_s1042: -307.5 +/- 62.4  (12s)
+[48/147] h2h:dqn_t0_s1044:ppo_t32_s1043: -611.9 +/- 124.6  (12s)
+[49/147] h2h:dqn_t0_s1044:nfsp_t33_s1044: -1182.0 +/- 119.3  (15s)
+[50/147] h2h:dqn_t0_s1044:nfsp_t44_s1042: -892.4 +/- 119.7  (15s)
+[51/147] h2h:dqn_t0_s1044:deepcfr_t27_s1043: -616.8 +/- 89.8  (13s)
+[52/147] h2h:dqn_t0_s1044:deepcfr_t0_s1044: -906.8 +/- 95.4  (13s)
+
+INFO - Restoring model from checkpoint...
+[53/147] h2h:dqn_t19_s1042:ppo_t35_s1042: +110.6 +/- 58.2  (11s)
+
+INFO - Restoring model from checkpoint...
+[54/147] h2h:dqn_t19_s1042:ppo_t0_s1043: +637.5 +/- 63.5  (8s)
+
+INFO - Restoring model from checkpoint...
+[55/147] h2h:dqn_t19_s1042:ppo_t32_s1044: +116.6 +/- 98.4  (12s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[56/147] h2h:dqn_t19_s1042:nfsp_t17_s1042: +22.4 +/- 94.4  (13s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[57/147] h2h:dqn_t19_s1042:nfsp_t44_s1043: +1.1 +/- 97.1  (13s)
+[58/147] h2h:dqn_t19_s1042:deepcfr_t27_s1044: -158.8 +/- 69.5  (11s)
+[59/147] h2h:dqn_t19_s1042:deepcfr_t24_s1042: -171.0 +/- 73.0  (12s)
+
+INFO - Restoring model from checkpoint...
+[60/147] h2h:dqn_t19_s1043:ppo_t35_s1043: -90.2 +/- 63.6  (12s)
+[61/147] h2h:dqn_t19_s1043:ppo_t0_s1044: +417.9 +/- 56.5  (10s)
+[62/147] h2h:dqn_t19_s1043:nfsp_t33_s1042: +8.6 +/- 91.4  (13s)
+[63/147] h2h:dqn_t19_s1043:nfsp_t17_s1043: -23.4 +/- 95.3  (12s)
+[64/147] h2h:dqn_t19_s1043:nfsp_t44_s1044: +3.1 +/- 92.7  (11s)
+[65/147] h2h:dqn_t19_s1043:deepcfr_t0_s1042: -309.6 +/- 74.6  (9s)
+[66/147] h2h:dqn_t19_s1043:deepcfr_t24_s1043: -141.8 +/- 72.7  (11s)
+
+INFO - Restoring model from checkpoint...
+[67/147] h2h:dqn_t19_s1044:ppo_t35_s1044: +17.1 +/- 67.3  (10s)
+
+INFO - Restoring model from checkpoint...
+[68/147] h2h:dqn_t19_s1044:ppo_t32_s1042: +20.6 +/- 93.1  (10s)
+
+INFO - Restoring model from checkpoint...
+
+INFO - Restoring model from checkpoint...
+[69/147] h2h:dqn_t19_s1044:nfsp_t33_s1043: -107.4 +/- 94.4  (11s)
+[70/147] h2h:dqn_t19_s1044:nfsp_t17_s1044: -54.6 +/- 94.3  (12s)
+[71/147] h2h:dqn_t19_s1044:deepcfr_t27_s1042: -133.9 +/- 68.8  (10s)
+[72/147] h2h:dqn_t19_s1044:deepcfr_t0_s1043: -327.0 +/- 72.3  (10s)
+[73/147] h2h:dqn_t19_s1044:deepcfr_t24_s1044: -154.5 +/- 69.9  (9s)
+[74/147] h2h:ppo_t35_s1042:ppo_t32_s1042: -1.0 +/- 53.6  (8s)
+[75/147] h2h:ppo_t35_s1042:nfsp_t17_s1043: -21.9 +/- 53.9  (11s)
+[76/147] h2h:ppo_t35_s1042:nfsp_t44_s1044: -90.9 +/- 54.0  (9s)
+[77/147] h2h:ppo_t35_s1042:deepcfr_t24_s1042: -23.6 +/- 42.9  (8s)
+[78/147] h2h:ppo_t35_s1043:ppo_t0_s1043: +363.9 +/- 45.2  (6s)
+[79/147] h2h:ppo_t35_s1043:ppo_t32_s1044: +136.2 +/- 60.7  (9s)
+[80/147] h2h:ppo_t35_s1043:nfsp_t44_s1042: -31.0 +/- 63.9  (9s)
+[81/147] h2h:ppo_t35_s1043:deepcfr_t0_s1043: -107.1 +/- 52.1  (10s)
+[82/147] h2h:ppo_t35_s1043:deepcfr_t24_s1044: +67.9 +/- 52.1  (8s)
+[83/147] h2h:ppo_t35_s1044:ppo_t32_s1042: +120.8 +/- 59.1  (8s)
+[84/147] h2h:ppo_t35_s1044:nfsp_t17_s1043: +21.1 +/- 61.1  (9s)
+[85/147] h2h:ppo_t35_s1044:nfsp_t44_s1044: +36.6 +/- 62.7  (10s)
+[86/147] h2h:ppo_t35_s1044:deepcfr_t24_s1042: +100.1 +/- 48.5  (10s)
+[87/147] h2h:ppo_t0_s1042:ppo_t32_s1043: +209.6 +/- 47.3  (10s)
+[88/147] h2h:ppo_t0_s1042:nfsp_t33_s1044: +78.8 +/- 50.1  (12s)
+[89/147] h2h:ppo_t0_s1042:nfsp_t44_s1042: +90.9 +/- 51.1  (11s)
+[90/147] h2h:ppo_t0_s1042:deepcfr_t27_s1043: -12.0 +/- 43.9  (10s)
+[91/147] h2h:ppo_t0_s1042:deepcfr_t0_s1044: -58.2 +/- 44.6  (10s)
+[92/147] h2h:ppo_t0_s1043:ppo_t32_s1042: -506.4 +/- 68.9  (8s)
+[93/147] h2h:ppo_t0_s1043:nfsp_t33_s1043: -464.6 +/- 66.2  (8s)
+[94/147] h2h:ppo_t0_s1043:nfsp_t17_s1044: -388.6 +/- 70.4  (7s)
+[95/147] h2h:ppo_t0_s1043:deepcfr_t27_s1042: -140.1 +/- 44.4  (6s)
+[96/147] h2h:ppo_t0_s1043:deepcfr_t0_s1043: -252.2 +/- 49.2  (7s)
+[97/147] h2h:ppo_t0_s1043:deepcfr_t24_s1044: -132.2 +/- 47.8  (7s)
+[98/147] h2h:ppo_t0_s1044:nfsp_t33_s1042: -320.2 +/- 53.0  (8s)
+[99/147] h2h:ppo_t0_s1044:nfsp_t17_s1043: -373.2 +/- 54.3  (8s)
+[100/147] h2h:ppo_t0_s1044:nfsp_t44_s1044: -255.2 +/- 52.3  (8s)
+[101/147] h2h:ppo_t0_s1044:deepcfr_t0_s1042: -132.2 +/- 43.7  (7s)
+[102/147] h2h:ppo_t0_s1044:deepcfr_t24_s1043: -92.6 +/- 43.7  (7s)
+[103/147] h2h:ppo_t32_s1042:nfsp_t33_s1044: +117.4 +/- 96.9  (10s)
+[104/147] h2h:ppo_t32_s1042:nfsp_t44_s1042: +274.0 +/- 104.9  (10s)
+[105/147] h2h:ppo_t32_s1042:deepcfr_t27_s1043: -121.9 +/- 65.9  (9s)
+[106/147] h2h:ppo_t32_s1042:deepcfr_t0_s1044: -265.9 +/- 72.4  (9s)
+[107/147] h2h:ppo_t32_s1043:nfsp_t33_s1042: -24.9 +/- 88.2  (9s)
+[108/147] h2h:ppo_t32_s1043:nfsp_t17_s1043: +53.4 +/- 92.6  (9s)
+[109/147] h2h:ppo_t32_s1043:nfsp_t44_s1044: +37.4 +/- 92.1  (9s)
+[110/147] h2h:ppo_t32_s1043:deepcfr_t0_s1042: -308.9 +/- 63.9  (9s)
+[111/147] h2h:ppo_t32_s1043:deepcfr_t24_s1043: -149.8 +/- 58.3  (9s)
+[112/147] h2h:ppo_t32_s1044:nfsp_t33_s1044: +71.4 +/- 101.2  (11s)
+[113/147] h2h:ppo_t32_s1044:nfsp_t44_s1042: +193.0 +/- 105.8  (11s)
+[114/147] h2h:ppo_t32_s1044:deepcfr_t27_s1043: -126.4 +/- 64.9  (9s)
+[115/147] h2h:ppo_t32_s1044:deepcfr_t0_s1044: -358.4 +/- 70.1  (10s)
+[116/147] h2h:nfsp_t33_s1042:nfsp_t17_s1042: -64.6 +/- 78.4  (14s)
+[117/147] h2h:nfsp_t33_s1042:nfsp_t44_s1043: -133.6 +/- 81.0  (11s)
+[118/147] h2h:nfsp_t33_s1042:deepcfr_t0_s1044: -327.2 +/- 69.9  (10s)
+[119/147] h2h:nfsp_t33_s1043:nfsp_t17_s1042: -37.8 +/- 82.8  (11s)
+[120/147] h2h:nfsp_t33_s1043:nfsp_t44_s1043: +147.8 +/- 80.7  (11s)
+[121/147] h2h:nfsp_t33_s1043:deepcfr_t0_s1044: -318.6 +/- 73.2  (10s)
+[122/147] h2h:nfsp_t33_s1044:nfsp_t17_s1042: +26.1 +/- 89.4  (13s)
+[123/147] h2h:nfsp_t33_s1044:nfsp_t44_s1043: +64.9 +/- 85.2  (12s)
+[124/147] h2h:nfsp_t33_s1044:deepcfr_t0_s1044: -356.8 +/- 72.9  (13s)
+[125/147] h2h:nfsp_t17_s1042:nfsp_t44_s1042: +108.5 +/- 82.6  (13s)
+[126/147] h2h:nfsp_t17_s1042:deepcfr_t27_s1043: -187.6 +/- 71.0  (13s)
+[127/147] h2h:nfsp_t17_s1042:deepcfr_t0_s1044: -358.4 +/- 72.9  (13s)
+[128/147] h2h:nfsp_t17_s1043:nfsp_t44_s1042: +68.4 +/- 89.5  (13s)
+[129/147] h2h:nfsp_t17_s1043:deepcfr_t27_s1043: -204.5 +/- 66.3  (13s)
+[130/147] h2h:nfsp_t17_s1043:deepcfr_t0_s1044: -365.0 +/- 73.4  (11s)
+[131/147] h2h:nfsp_t17_s1044:nfsp_t44_s1042: +87.2 +/- 85.9  (13s)
+[132/147] h2h:nfsp_t17_s1044:deepcfr_t27_s1043: -204.9 +/- 71.1  (13s)
+[133/147] h2h:nfsp_t17_s1044:deepcfr_t0_s1044: -374.4 +/- 70.1  (11s)
+[134/147] h2h:nfsp_t44_s1042:deepcfr_t27_s1042: -279.5 +/- 72.7  (11s)
+[135/147] h2h:nfsp_t44_s1042:deepcfr_t0_s1043: -379.9 +/- 76.5  (11s)
+[136/147] h2h:nfsp_t44_s1042:deepcfr_t24_s1044: -340.4 +/- 73.4  (13s)
+[137/147] h2h:nfsp_t44_s1043:deepcfr_t0_s1042: -321.1 +/- 67.7  (14s)
+[138/147] h2h:nfsp_t44_s1043:deepcfr_t24_s1043: -117.2 +/- 69.9  (14s)
+[139/147] h2h:nfsp_t44_s1044:deepcfr_t27_s1044: -159.0 +/- 69.0  (14s)
+[140/147] h2h:nfsp_t44_s1044:deepcfr_t24_s1042: -157.8 +/- 70.2  (12s)
+[141/147] h2h:deepcfr_t27_s1042:deepcfr_t0_s1043: -53.6 +/- 50.3  (10s)
+[142/147] h2h:deepcfr_t27_s1042:deepcfr_t24_s1044: -33.4 +/- 42.4  (11s)
+[143/147] h2h:deepcfr_t27_s1043:deepcfr_t24_s1042: +48.5 +/- 43.1  (10s)
+[144/147] h2h:deepcfr_t27_s1044:deepcfr_t0_s1043: -134.0 +/- 49.3  (6s)
+[145/147] h2h:deepcfr_t27_s1044:deepcfr_t24_s1044: -96.2 +/- 44.9  (6s)
+[146/147] h2h:deepcfr_t0_s1043:deepcfr_t24_s1042: +96.5 +/- 49.1  (7s)
+[147/147] h2h:deepcfr_t0_s1044:deepcfr_t24_s1043: +78.6 +/- 52.4  (6s)

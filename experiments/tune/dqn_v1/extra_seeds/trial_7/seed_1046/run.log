@@ -1,0 +1,95 @@
+
+----------------------------------------
+  episode      |  99999
+  reward       |  -2203.5
+----------------------------------------
+
+[Episode 99999] panel min -2203.5  mean -1081.3 mbb/h  |  random +2422±117  station -42±36  maniac -176±126  nit -921±137  tag -2064±177  lag -2204±183
+
+[Episode 99999]   actions: call=16% raise=65% fold=0% check=19%  (31s)
+
+----------------------------------------
+  episode      |  199999
+  reward       |  -1907.0
+----------------------------------------
+
+[Episode 199999] panel min -1907.0  mean -805.2 mbb/h  |  random +2390±113  station +78±51  maniac +248±247  nit -810±131  tag -1636±156  lag -1907±167
+
+[Episode 199999]   actions: call=15% raise=64% fold=2% check=20%  (19s)
+
+----------------------------------------
+  episode      |  299999
+  reward       |  -1355.0
+----------------------------------------
+
+[Episode 299999] panel min -1355.0  mean -604.4 mbb/h  |  random +1820±106  station +310±62  maniac -212±311  nit -570±112  tag -1194±141  lag -1355±147
+
+[Episode 299999]   actions: call=18% raise=58% fold=6% check=18%  (15s)
+
+----------------------------------------
+  episode      |  399999
+  reward       |  -1092.5
+----------------------------------------
+
+[Episode 399999] panel min -1092.5  mean -504.1 mbb/h  |  random +1606±96  station +331±65  maniac -521±285  nit -432±100  tag -806±128  lag -1092±147
+
+[Episode 399999]   actions: call=23% raise=51% fold=8% check=19%  (14s)
+
+----------------------------------------
+  episode      |  499999
+  reward       |  -944.0
+----------------------------------------
+
+[Episode 499999] panel min -944.0  mean -571.9 mbb/h  |  random +1576±98  station +173±69  maniac -944±284  nit -456±99  tag -775±121  lag -858±138
+
+[Episode 499999]   actions: call=23% raise=49% fold=8% check=20%  (15s)
+
+----------------------------------------
+  episode      |  599999
+  reward       |  -1058.0
+----------------------------------------
+
+[Episode 599999] panel min -1058.0  mean -627.4 mbb/h  |  random +1344±95  station +124±66  maniac -964±260  nit -354±84  tag -886±115  lag -1058±130
+
+[Episode 599999]   actions: call=26% raise=41% fold=9% check=24%  (17s)
+
+----------------------------------------
+  episode      |  699999
+  reward       |  -866.5
+----------------------------------------
+
+[Episode 699999] panel min -866.5  mean -462.3 mbb/h  |  random +1586±91  station +177±65  maniac -394±254  nit -451±91  tag -777±111  lag -866±129
+
+[Episode 699999]   actions: call=25% raise=44% fold=9% check=23%  (17s)
+
+----------------------------------------
+  episode      |  799999
+  reward       |  -819.5
+----------------------------------------
+
+[Episode 799999] panel min -819.5  mean -509.9 mbb/h  |  random +1386±91  station +221±61  maniac -725±263  nit -438±86  tag -788±104  lag -820±120
+
+[Episode 799999]   actions: call=23% raise=41% fold=9% check=27%  (15s)
+
+----------------------------------------
+  episode      |  899999
+  reward       |  -1013.5
+----------------------------------------
+
+[Episode 899999] panel min -1013.5  mean -501.0 mbb/h  |  random +1399±92  station +262±59  maniac -1014±247  nit -312±80  tag -674±109  lag -768±124
+
+[Episode 899999]   actions: call=24% raise=39% fold=9% check=29%  (14s)
+
+----------------------------------------
+  episode      |  999999
+  reward       |  -1233.5
+----------------------------------------
+
+[Episode 999999] panel min -1233.5  mean -567.4 mbb/h  |  random +1323±94  station +200±55  maniac -1234±249  nit -326±80  tag -598±100  lag -880±123
+
+[Episode 999999]   actions: call=25% raise=34% fold=9% check=32%  (12s)
+
+Logs saved in experiments\tune\dqn_v1\extra_seeds\trial_7\seed_1046/
+
+Model saved to experiments\tune\dqn_v1\extra_seeds\trial_7\seed_1046/
+Learning curve saved to experiments\tune\dqn_v1\extra_seeds\trial_7\seed_1046/fig.png
