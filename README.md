@@ -142,7 +142,7 @@ python experiments/analysis/five_seeds_extra.py
 ```
 
 To check a single trained agent without retraining anything, download the
-checkpoints from Zenodo, unpack them into the repository root (they keep their
+checkpoints from [Zenodo](https://doi.org/10.5281/zenodo.25153694), unpack them into the repository root (they keep their
 `experiments/tune/...` paths), and run for example:
 
 ```
@@ -164,9 +164,11 @@ machines and PyTorch versions.
 ## Data and models
 
 The trained checkpoints of all agents that appear in the thesis are archived on
-Zenodo: **DOI: TODO** (the final agents in both games, the extended runs, the
-three finalist configurations of every study and the ablations). They are not
-in this repository because of their size.
+Zenodo: **[doi:10.5281/zenodo.25153694](https://doi.org/10.5281/zenodo.25153694)**
+(the final agents in both games, the extended runs, the three finalist
+configurations of every study and the ablations). They are not in this
+repository because of their size. The `index.csv` of the record maps every
+checkpoint to its algorithm, configuration, seed and role in the thesis.
 
 The raw per-hand records of the playing statistics
 (`experiments/*/panel_style/hands/`, about 830 MB) are not archived, as
@@ -174,8 +176,9 @@ The raw per-hand records of the playing statistics
 
 ## Citation
 
-If you use this code, please cite the thesis (see `.zenodo.json` or the Zenodo
-record of this repository).
+If you use this code, please cite the thesis given at the top of this README.
+If you use the trained agents, please also cite the dataset
+(doi:10.5281/zenodo.25153694).
 
 ## License
 
