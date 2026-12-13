@@ -1,0 +1,41 @@
+{
+  "title": "Experiment code for the bachelor thesis \"Performance comparison of deep reinforcement learning architectures for Texas hold'em\"",
+  "upload_type": "software",
+  "description": "<p>Code of the experiments of the bachelor thesis <em>Performance comparison of deep reinforcement learning architectures for Texas hold'em</em> (Prague University of Economics and Business, Faculty of Informatics and Statistics, 2026).</p><p>The thesis compares four deep reinforcement learning algorithms, DQN, PPO, NFSP and Deep CFR, in RLCard's Leduc Hold'em and heads-up Limit Hold'em. The repository contains the agents, the hyperparameter tuning with Optuna, the training by self-play, the evaluation protocol (exact exploitability in Leduc Hold'em, local best response in Limit Hold'em, two panels of rule-based opponents, head-to-head matches on duplicate deals) and the result files behind the tables and figures of the thesis. The trained model checkpoints are archived in a separate Zenodo record.</p>",
+  "creators": [
+    {
+      "name": "Časar, Petr",
+      "affiliation": "Prague University of Economics and Business"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Vadinský, Ondřej",
+      "affiliation": "Prague University of Economics and Business",
+      "type": "Supervisor"
+    }
+  ],
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "deep reinforcement learning",
+    "Texas Hold'em",
+    "poker",
+    "imperfect-information games",
+    "exploitability",
+    "self-play",
+    "DQN",
+    "PPO",
+    "Neural Fictitious Self-Play",
+    "Deep CFR",
+    "RLCard"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/datamllab/rlcard",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Files derived from RLCard and OpenSpiel (deep_cfr_agent_new.py, nfsp_agent_XPU.py, dqn_agent_XPU.py, dqn_agent_relu.py) keep their original Apache-2.0 or MIT licenses; see LICENSE."
+}
