@@ -67,6 +67,7 @@ All scripts are run from the repository root. The tests run with
 | `panel_b.py` | second panel (chart, trapper, weak-tight) |
 | `honest_agent_limited.py` | the honest agent, used only for the warm-up |
 | `exploitability.py` | local best response (LBR) for Limit Hold'em |
+| `lbr_paper.py` | LBR with the raise rule of the original algorithm, a check on the final agents (results in `experiments/final5/lbr_paper/`) |
 | `leduc.py` | exact exploitability, CFR+ and exact head-to-head results in Leduc Hold'em |
 | `agent_loading.py` | loads any saved agent as a frozen policy |
 | `tune.py`, `tune_spaces.py` | Optuna tuning (TPE, successive halving) and search spaces |
@@ -127,6 +128,10 @@ python experiments/run_extended.py --run ppo_v2:4000000 --run nfsp_v3:8000000 --
 
 # 4. Final evaluation (panel, LBR, round robin; exact evaluation in Leduc)
 python experiments/run_five_seeds_eval.py
+
+# LBR check: value a raise against the range that does not fold (Lisy & Bowling)
+python lbr_paper.py run --workers 12
+python lbr_paper.py report
 
 # 5. Robustness checks and ablations
 python experiments/run_config_sensitivity.py run
